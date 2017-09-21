@@ -1,5 +1,3 @@
-# Python Primer
-
 Python applications such as Nion Swift use a variety of Python packages that need to be installed into Python.
 
 Predefined packages (such as SciPy) are installed using one of several tools: `pip`, `easy_install`, or `conda`.
