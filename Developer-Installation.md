@@ -1,5 +1,3 @@
-# Developer Installation
-
 This guide assumes you are familiar with the Python path and Python environments. See [Python Primer](Python-primer) for more info.
 
 There are a few installation techniques and file layouts to use when installing Nion Swift. This one assumes you will be installing for development.
