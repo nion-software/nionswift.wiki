@@ -1,5 +1,3 @@
-# Labels used for issues
-
 This project utilizes labels to categorize workflow, type, priority, difficulty, platform, and topics.
 
 ## Workflow
