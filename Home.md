@@ -5,6 +5,7 @@
 # Developer Information
 
 * [Python Primer](Python-primer)
+* [Developer Installation](Developer-installation)
 
 # Specifications
 
