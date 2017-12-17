@@ -149,3 +149,16 @@ They want to have multiple edges selectable and overlayable.
 
 User has a spectrum image and wants to align the zero loss peak and then background subtract a specific edge for the
 entire spectrum image.
+
+User acquires a context image and a few spectrum image sets from different regions consisting of a high resolution
+sub-scan in multiple channels, a spectrum image, and the sub-scan readout during the spectrum image in multiple
+channels.
+
+User wants to know which spectrum image sets came from a particular context image.
+
+User finds interesting sample location, acquires context image, then a spectrum image, then another context image
+to compare damage after the spectrum image.
+
+User wants to track items in a library file by user and data set.
+
+User wants to track items in a library file by sample and data set.
