@@ -1,6 +1,4 @@
-# Functional Overview
-
-This information describes the functional overview of the software.
+This describes the functional overview of the software.
 
 ## Library Model
 
