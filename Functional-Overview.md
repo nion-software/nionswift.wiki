@@ -48,7 +48,7 @@ A notebook window...
 
 An output window...
 
-An API is a programming interface to a subset of functionlity.
+The [programming interface](Programming-Interface) provides access to functionality from Python.
 
 The library API...
 
@@ -140,7 +140,7 @@ Displays are associated with a single library item.
 
 A raster display displays a 2d data.
 
-A line plot display displays multiple 1d data with a common y-axis and x-axis.
+A [line plot display](Line-Plot-Display) displays multiple 1d data with a common y-axis and x-axis.
 
 A multi-raster display displays multiple 2d data within a larger coordinate system.
 
