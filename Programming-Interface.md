@@ -13,3 +13,11 @@ The API may be split into modules representing different types of functionality.
 
 In addition to the API provided by the application itself, extensions and plug-ins may themselves provide additional
 APIs.
+
+The library should be accessed and manipulated from the main thread and always be fast.
+
+The UI should always run on the main thread and always be fast.
+
+Data processing should be run on a thread and can be time consuming.
+
+The API should provide straightforward mechanisms for ensuring proper thread usage.
