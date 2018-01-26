@@ -37,21 +37,29 @@ Discrete data is resampled into bins such that the number of bins matches the pl
 
 ## Coordinate System and Axes
 
-Each plot has a coordinate system that defines the units in the y and x axes and the domain of the x-axis.
+A line plot has three possible coordinate systems: a calibrated coordinate system, an uncalibrated (pixel) coordinate
+system, and a fractional coordinate system.
 
-The coordinate system for a line plot associated with a single data item is determined by the data item and can change.
+The calibrated coordinate system is derived from the uncalibrated coordinate system by applying the dimensional
+calibrations.
 
-The coordinate system for a line plot associated with a composite data item must be initialized at creation and cannot
-change.
+The fractional coordinate system is derived from the uncalibrated coordinate system by dividing by the dimensional
+scale.
 
-Intervals, channels, and other items referring to the x-axis are defined in fractional coordinates of the x coordinate
-system.
+For a line plot associated with a single data item, the uncalibrated coordinate system is dynamically determined from
+the source data and dimensional calibrations. The dimensional scale (for fractional coordinates) is the length of the
+data.
+
+For a line plot associated with a composite data item, the uncalibrated coordinate system is determined from the
+dimensional scale and dimensional calibration stored in the display. If the dimensional scale or dimensional calibration
+are not specified, no graphs are drawn.
+
+Intervals, channels, and other graphic items referring to the x-axis are defined in fractional coordinates of the x
+coordinate system.
 
 Data layers with units different from the coordinate system are not displayed.
 
 The line plot y-axis may be fixed or automatically determined by the data and calibration of constituent data.
-
-The y-axis should have overshoot and hysteresis to avoid jumping around during live acquisition.
 
 (_Future_) The line plot should allow a reduced y-axis for part of the plot, allowing additional detail past a
 particular x-value.
@@ -73,6 +81,8 @@ A rough algorithm for layout:
     plot = PlotFunction(layout, data, axes)
     painting = PaintFunction(layout, plot)
 ```
+
+The y-axis should have overshoot and hysteresis to avoid jumping around during live acquisition.
 
 ## Rendering
 
