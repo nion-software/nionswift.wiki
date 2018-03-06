@@ -3,6 +3,7 @@
 * [Labels for Issues](Labels-for-issues)
 * [Requirements](Requirements)
 * [Functional Overview](Functional-overview)
+* [Release Checklist](Release-Checklist)
 
 # Developer Information
 
