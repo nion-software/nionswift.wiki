@@ -43,6 +43,38 @@ Finally, you must launch `NionUILauncher` (downloaded above) with *two* command 
 
 Now you should have a working copy of Nion Swift.
 
+### Development within PyCharm
+
+If you're developing in PyCharm, you will need to Edit Run/Debug Configurations (usually in a pop-up
+menu item at the top right of the PyCharm main window). Add an item to the Python section and make sure
+is showing Script Path at the top left of the content portion of the panel. If it is showing Module Name,
+change it to Script Path.
+
+Next you will need to save the following code to a new file `launch.py` (you can put this anywhere). This
+short program allows PyCharm to launch Nion Swift as Python, but run Swift.exe.
+
+```
+import subprocess
+import sys
+proc = subprocess.Popen(sys.argv[1:], universal_newlines=True)
+proc.communicate()
+```
+
+Now, back in PyCharm Edit Run/Debug Configuration, you will change the Script Path to the path of `launch.py`.
+
+In the Parameters line, you will pass three parameters, separated by spaces:
+
+`"/path/to/Swift.exe" "/path/to/miniconda/env/dev" nionui_app.nionswift`
+
+Finally, make sure the Python interpreter is set to something that can run `launch.py` (usually the same
+as you pass to Nion Swift).
+
+How does this work? PyCharm launches `launch.py` as a Python program with the parameters you specify in the Parameters line. These parameters tell `launch.py` to run `Swift.exe` with two parameters to it: the Python interpreter to use and the application to load (`nionui_app.nionswift`).
+
+This technique allows Nion Swift to launch from PyCharm. The drawback is that since Swift is launched as a secondary process (via `launch.py`), no debugging is available.
+
+We're investigating other techniques to launch Nion Swift with debugging enabled.
+
 ## Installing Additional Packages
 
 If you are developing a camera or another Nion Swift package, you can follow the methods above.
