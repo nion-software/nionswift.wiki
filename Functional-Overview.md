@@ -5,7 +5,7 @@ This describes the functional overview of the software.
 A [master library](#master-library) tracks libraries and workspaces. There is one master library per user account on the
 computer.
 
-A [library](#libraries) tracks library items, workspaces, groups, data channels, and computations.
+A [library](#libraries) tracks library items, workspaces, groups, data channels, computations, and relationships.
 
 A [library item](#library-items) is an individually tracked item in the library with an associated display.
 
@@ -22,10 +22,13 @@ A [library group](#library-groups) is an application or user defined, ordered or
 A [data structure](#data-structures) is an object tracked by the library which has properties and references to other
 objects.
 
-A [computations](#computations) is relationship between library items and has inputs and outputs. When inputs change,
+A [computation](#computations) is relationship between library items and has inputs and outputs. When inputs change,
 the computation is executed and updates its outputs.
 
 A [data channel](#data-channels) maps acquisition data to data items efficiently.
+
+A [relationship](#relationships) may exist between entities such as library items, displays, graphics, data structures,
+and computations.
 
 ## User Interface
 
@@ -140,6 +143,61 @@ A data channel works towards reducing latency and increasing throughput of data 
 Graphics are annotations drawn on top of data such as rectangles, lines, masks, etc.
 
 Graphics are not to be confused with adornments that are intrinsic to a display such as axes labels on a line plot.
+
+## Relationships
+
+The master library tracks various types of relationships between items. The relationships are used to manage writing to
+disk, deleting, and more.
+
+Computations have inputs, outputs, and a source.
+
+Data structures have referenced objects.
+
+Library items, data structures, and computations may have sources.
+
+Connections have source, target, and a parent.
+
+Top level dependencies are established when creating or modifying a computation. All outputs are dependencies of all
+inputs.
+
+When an item is marked for a transaction (limited disk writes, for performance), related items are also marked for
+transaction according to [transaction rules](#Transaction-Rules).
+
+When an item is removed, related items are deleted according to [cascade delete rules](#Cascade-Delete-Rules).
+
+## Transaction Rules
+
+For an item, all top level dependent items (computation related dependencies) are recursively included in the
+transaction.
+
+If the item is a library item, all graphics on all displays are recursively included in the transaction.
+
+If the item is a data structure, all referenced items are recursively included in the transaction. 
+
+If the item is a connection, both source and target items are recursively included in the transaction. 
+
+## Cascade Delete Rules
+
+For an item, all top level dependent items (computation related dependencies) are recursively included in the
+cascade.
+
+A data item which is the only dependency of a graphic recursively includes the graphic in the cascade.
+
+A computation where all inputs are deleted or any output is deleted is recursively included in the cascade.
+
+If the item is a library item, all graphics on all displays are recursively included in the cascade.
+
+If the item is a computation, all outputs of the computation are recursively included in the cascade.
+
+If the item is a source for a library item, the library item is recursively included in the cascade.
+
+If the item is a source for a data structure, the data structure is recursively included in the cascade.
+
+If the item is a source for a computation, the computation is recursively included in the cascade.
+
+If the item is a parent for a connection, the connection is recursively included in the cascade.
+
+Data structure references are not directly included in the cascade. TODO: Should they be?
 
 ## Displays
 
