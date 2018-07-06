@@ -17,7 +17,8 @@ One way of using this checklist is to copy it to another page for a specific rel
 * [ ] Generate API documentation files (website). Requires typeshed update first. (api_tool)
 * [ ] Generate proxy files for connection. (api_tool: Classes.py)
 * [ ] Generate FacadeQueued file (see notes in file; copy from nionlib). (api_tool)
-* [ ] Push any open source packages to PyPI.
+* [ ] Tag any open source packages to PyPI.
+* [ ] Push any tagged open source packages to conda.
 * [ ] Tag nionui-launcher for builds on Travis.
 * [ ] Update website with download instructions.
 * [ ] Upload versions to website.
