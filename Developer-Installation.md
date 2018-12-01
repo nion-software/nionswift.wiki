@@ -86,3 +86,73 @@ A microscope simulator:
 
     $ git clone https://github.com/nion-software/nionswift-usim.git
     $ pip install -e nionswift-usim
+
+### Other Notes (2018-11-30)
+
+- Install NotePad++
+- Install Git
+- Install conda (`C:\NionApps\Miniconda3`)
+```
+C:\NionApps\Miniconda3\Scripts\Activate.bat
+conda create -n developer scipy pytz h5py pillow tzlocal -y
+conda activate developer
+```
+```
+cd C:\NionApps
+mkdir Developer\trunk
+cd Developer\trunk
+```
+```
+git clone https://github.com/nion-software/nionutils.git
+git clone https://github.com/nion-software/niondata.git
+git clone https://github.com/nion-software/nionui.git
+git clone https://github.com/nion-software/nionswift.git
+git clone https://github.com/nion-software/nionswift-io.git
+git clone https://github.com/nion-software/nionswift-instrumentation-kit.git
+git clone https://github.com/nion-software/nionswift-video-capture.git
+git clone https://github.com/nion-software/eels-analysis.git nionswift-eels-analysis
+git clone https://github.com/nion-software/experimental.git nionswift-experimental
+```
+```
+pushd nionutils
+python setup.py develop
+popd
+pushd niondata
+python setup.py develop
+popd
+pushd nionui
+python setup.py develop
+popd
+pushd nionswift
+python setup.py develop
+popd
+pushd nionswift-io
+python setup.py develop
+popd
+pushd nionswift-instrumentation-kit
+python setup.py develop
+popd
+pushd nionswift-video-capture
+python setup.py develop
+popd
+pushd nionswift-eels-analysis
+python setup.py develop
+popd
+pushd nionswift-experimental
+python setup.py develop
+popd
+```
+```
+conda install -c nion nionswift-tool
+```
+- Copy the DLL files to Python environment
+```
+git clone https://github.com/nion-software/nion-instrumentation.git
+pushd nion-instrumentation
+python setup.py develop
+popd
+```
+- install PyCharm CE, run with defaults
+- configure interpreter to point to developer environment
+- add configuration (Python)
+- `C:\NionApps\Miniconda3\envs\developer\Scripts\nionswift-script.py`
