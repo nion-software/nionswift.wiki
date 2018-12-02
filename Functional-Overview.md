@@ -1,42 +1,34 @@
-This describes the functional overview of the software.
+This describes the functional overview of the software. This document is a mix of the current state and the desired state of the software.
 
 ## Library Model
 
-A [master library](#master-library) tracks libraries and workspaces. There is one master library per user account on the
-computer.
+A [master library](#master-library) tracks libraries and workspaces. There is one master library per user account on the computer.
 
-A [library](#libraries) tracks library items, workspaces, groups, data channels, computations, and relationships.
+A [library](#libraries) tracks data items, display items, workspaces, groups, data channels, computations, and relationships.
 
-A [library item](#library-items) is an individually tracked item in the library with an associated display.
+A [data item](#data-items) is an individually tracked data item in the library with one or more associated display items. A data item stores data on disk.
 
-A [data item](#data-items) is one type of library item, storing data on disk.
+A [display item](#display-items) is a display for one or more data items.
 
-A [composite item](#composite-items) is another type of library item, consisting of references to other library items.
+Display items may have [graphics](#graphics), which may also serve as regions when the display represents data.
 
-A [display](#displays) describes how to convert a library item into drawing commands for display.
+A [library group](#library-groups) is an application or user defined, ordered or unordered set of display items.
 
-Displays may have [graphics](#graphics), which may also serve as regions when the display represents data.
+A [data structure](#data-structures) is an object tracked by the library which has properties and references to other objects.
 
-A [library group](#library-groups) is an application or user defined, ordered or unordered set of library items.
+A [computation](#computations) is relationship between data items and other objects and has inputs and outputs. When inputs change, the computation is executed and updates its outputs.
 
-A [data structure](#data-structures) is an object tracked by the library which has properties and references to other
-objects.
+A [data channel](#data-channels) maps acquisition data to data items efficiently. It is used to push data into the library from threads, typically during acquisition.
 
-A [computation](#computations) is relationship between library items and has inputs and outputs. When inputs change,
-the computation is executed and updates its outputs.
-
-A [data channel](#data-channels) maps acquisition data to data items efficiently.
-
-A [relationship](#relationships) may exist between entities such as library items, displays, graphics, data structures,
-and computations.
+A [relationship](#relationships) may exist between entities such as data items, display items, graphics, data structures, and computations.
 
 ## User Interface
 
 A [workspace](#workspaces) is graphical layouts of display panels. A display panel is a drawn display.
 
-A [library browser](#library-browsers) allows the user to filter and display the library items.
+A [library browser](#library-browsers) allows the user to filter and display the display items.
 
-An inspector is a panel attached to the main workspace display to inspect selected library items.
+An inspector is a panel attached to the main workspace display to inspect selected display items.
 
 A utility window is a stay-on-top window for editing more complex items. Scripting is done through utility windows.
 
@@ -81,36 +73,37 @@ A library is associated with a particular storage entity such as a folder or an 
 
 A library has multiple ways of forming subsets of its items.
 
-## Library Items
-
-A library item tracks of metadata, graphics, and sometimes relationships to other library items.
-
-A library item may belong to any number of groups in a hierarchical group structure. 
-
-A library item may belong to any number of dynamic sets based on metadata.
-
-A library item may belong to any number of workspaces.
-
 ## Data Items
 
-A data item represents data having a sequence dimension, one or more collection dimension sets, and a data dimension set
-that is typically 1d, 2d, or 3d. The data may be backed by a continuous array, a sparse array, or a program/equation.
+A data item represents data having a sequence dimension, one or more collection dimension sets, and a data dimension set that is typically 1d, 2d, or 3d. The data may be backed by a continuous array, a sparse array, or a program/equation.
 
 A data item has the ability to be paged into and out of memory or at least be memory mapped.
 
-## Composite Items
+## Display Items
 
-A composite item is an aggregation of multiple data items and tracks references to other data items.
+A display item tracks metadata, graphics, and references to one or more data items.
+
+A display item may belong to any number of groups in a hierarchical group structure. 
+
+A display item may belong to any number of dynamic sets based on metadata.
+
+A display item may belong to any number of workspaces.
+
+A composite display item is a display item with multiple data items .
+
+A display data channel is associated with each data item within the display item to describe the conversion from data to 1d or 2d display data.
+
+A display item is displayed via a display canvas item, which describes its conversion to drawing commands.
 
 ## Library Groups
 
-Library items can be organized into various groupings.
+Display items can be organized into various groupings.
 
-A group is an arbitrary grouping of library items organized by the user with a fixed ordering.
+A group is an arbitrary grouping of display items organized by the user with a fixed ordering.
 
-A set is a grouping of library items generated by an application such as spectrum imaging.
+A set is a grouping of display items generated by an application such as spectrum imaging.
 
-A folder is a grouping of library items where any library item can only be in a single folder.
+A folder is a grouping of display items where any display item can only be in a single folder.
 
 ## Data Structures
 
@@ -118,12 +111,11 @@ A data structure is an object tracked by the library which contains properties a
 
 ## Computations
 
-A computation is a small thunk of code which watches a set of inputs for changes and then executes its code to produce
-or update its outputs.
+A computation is a small thunk of code which watches a set of inputs for changes and then executes its code to produce or update its outputs.
 
-A computation input can be a library item, special subsets of a library item, or dynamic sets of library items.
+A computation input can be a data item, special subsets of a data item, or dynamic sets of data items.
 
-An example of a special subset would be a data source comprised of data and a rectangular sub-region.
+An example of a special subset would be a data source comprised of data from a data item and a rectangular sub-region on a display item.
 
 Another example of a special subset would be data plus a mask.
 
@@ -133,8 +125,7 @@ A computation executes its code in a thread but makes updates to the model in th
 
 A data channel facilitates an efficient pipeline from an acquisition device to display.
 
-A data channel allows the acquisition device to push data into the application on a thread, record it in the library,
-and ultimately display it on a thread.
+A data channel allows the acquisition device to push data into the application on a thread, record it in the library, and ultimately display it on a thread.
 
 A data channel works towards reducing latency and increasing throughput of data and displays.
 
@@ -146,8 +137,7 @@ Graphics are not to be confused with adornments that are intrinsic to a display 
 
 ## Relationships
 
-The master library tracks various types of relationships between items. The relationships are used to manage writing to
-disk, deleting, and more.
+The master library tracks various types of relationships between items. The relationships are used to manage writing to disk, deleting, and more.
 
 Computations have inputs, outputs, and a source.
 
@@ -157,8 +147,7 @@ Library items, data structures, and computations may have sources.
 
 Connections have source, target, and a parent.
 
-Top level dependencies are established when creating or modifying a computation. All outputs are dependencies of all
-inputs.
+Top level dependencies are established when creating or modifying a computation. All outputs are dependencies of all inputs.
 
 When an item is marked for a transaction (limited disk writes, for performance), related items are also marked for
 transaction according to [transaction rules](#Transaction-Rules).
@@ -167,10 +156,9 @@ When an item is removed, related items are deleted according to [cascade delete 
 
 ## Transaction Rules
 
-For an item, all top level dependent items (computation related dependencies) are recursively included in the
-transaction.
+For an item, all top level dependent items (computation related dependencies) are recursively included in the transaction.
 
-If the item is a library item, all graphics on all displays are recursively included in the transaction.
+If the item is a display item, the display items graphics are recursively included in the transaction.
 
 If the item is a data structure, all referenced items are recursively included in the transaction. 
 
@@ -185,11 +173,13 @@ A data item which is the only dependency of a graphic recursively includes the g
 
 A computation where all inputs are deleted or any output is deleted is recursively included in the cascade.
 
-If the item is a library item, all graphics on all displays are recursively included in the cascade.
+If the item is a data item with a single display item, the display item is recursively included in the cascade.
+
+If the item is a display item, the display items graphics are recursively included in the cascade.
 
 If the item is a computation, all outputs of the computation are recursively included in the cascade.
 
-If the item is a source for a library item, the library item is recursively included in the cascade.
+If the item is a source for a data item, the data item is recursively included in the cascade.
 
 If the item is a source for a data structure, the data structure is recursively included in the cascade.
 
@@ -200,8 +190,6 @@ If the item is a parent for a connection, the connection is recursively included
 Data structure references are not directly included in the cascade. TODO: Should they be?
 
 ## Displays
-
-Displays are associated with a single library item.
 
 A raster display displays a 2d data.
 
@@ -217,7 +205,7 @@ A report display is a composite display with a specific visual layout and possib
 
 ## Workspaces
 
-Workspaces are graphical layouts of display panels, which are where library items are drawn.
+Workspaces are graphical layouts of display panels, which are where display items are drawn.
 
 A workspace may be associated with the master library, a library, applications, or users.
 
