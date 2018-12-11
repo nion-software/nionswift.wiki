@@ -62,6 +62,8 @@ An application is a module using the API to extend functionality.
 
 ## Master Library
 
+See updated [data storage](Data-Storage) page.
+
 A master library tracks libraries and workspaces. There is one master library per user account on the computer.
 
 The user can add and subtract libraries from the master library. For instance, a visiting user can create a new library
