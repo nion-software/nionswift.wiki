@@ -71,11 +71,23 @@ A project stores data items, display items, connections, data structures, and co
 
 A project reference may be a project index file, which describes how to find or generate the data items (on the web or in a subfolder, for instance), and directly stores display items, connections, data structures, and computations. It may also store metadata about the data items if the data item files cannot store the information directly or are read-only.
 
-A project reference may also be a self-contained project file, which stores data items, connections, data strutures, and computations directly in the file. An example of this would be an HDF5 file.
+A project reference may also be a self-contained project file, which stores data items, connections, data structures, and computations directly in the file. An example of this would be an HDF5 file.
 
 A project index file may be configured to recursively or non-recursively load all files matching its data item file criteria starting from its folder or from an explicitly listed folder, or may explicitly list specific absolute or relative files.
 
 A project index file may contain additional metadata about individual data items if the data item file format is read-only or otherwise cannot store the required information. In this case, a UUID will be assigned and associated with a file path.
+
+Caching
+-------
+TODO: where do cached previews and other data go?
+
+Switching Profiles
+------------------
+- TODO: stop all acquisition
+- TODO: stop all computations
+- TODO: unload all projects
+- TODO: load new projects
+- TODO: establish data item references
 
 HDF5 Files
 ----------

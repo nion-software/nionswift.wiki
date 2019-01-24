@@ -109,9 +109,13 @@ A folder is a grouping of display items where any display item can only be in a 
 
 ## Data Structures
 
+See updated [data structures](Data-Structures) page.
+
 A data structure is an object tracked by the library which contains properties and references to other objects.
 
 ## Computations
+
+See updated [processing](Processing) page.
 
 A computation is a small thunk of code which watches a set of inputs for changes and then executes its code to produce or update its outputs.
 
