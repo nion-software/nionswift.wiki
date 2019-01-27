@@ -17,3 +17,5 @@ Data structure/computation/application
 - Reference counting
 - Copying (what needs to be copied)
 - Delete enabled (what should be deletable)
+- Version compatibility checking
+- Format migration 
