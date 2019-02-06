@@ -153,6 +153,8 @@ python setup.py develop
 popd
 ```
 - install PyCharm CE, run with defaults
-- configure interpreter to point to developer environment
+- configure interpreter to point to conda developer environment
+- configure the project to point to Developer\trunk
 - add configuration (Python)
-- `C:\NionApps\Miniconda3\envs\developer\Scripts\nionswift-script.py`
+- Windows script: `C:\NionApps\Miniconda3\envs\developer\Scripts\nionswift-script.py`
+- macOS script: `/path/to/miniconda3/envs/test/bin/nionswift-tool`
