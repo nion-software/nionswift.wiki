@@ -32,9 +32,9 @@ When projects or collections are selected and have focus, the inspector provides
 
 The filter panel allows the user to specify a filter. A filter can be saved as a smart collection. The filter panel includes an interface for text search, rating and flag search, and can be expanded with additional criteria.
 
-The data panel shows the items in the selected project(s) or collection(s), filtered by the filter described in the filter section. Items may include data items, connections, data structures, and computations.
+The data panel shows the items in the selected project(s) or collection(s), filtered by the filter described in the filter section. Items may include data items, display items, connections, data structures, and computations.
 
-The user can move or items between projects by selecting a project and dragging the desired items to a different project. The user can copy items by snapshot or duplicate and then dragging the new item to the desired target.
+The user can move items between projects by selecting a project and dragging the desired items to a different project. The user can copy items by snapshot or duplicate and then dragging the new item to the desired target.
 
 The user can add items to a regular collection by selecting the desired items and dragging them to a regular collection. Dragging items from a collection to a project is not allowed.
 
@@ -59,7 +59,7 @@ The user should be able to determine where an item is stored, whether it be an i
 
 Startup
 -------
-When the application launches, it reads its preferences from the Application Data folder. The preferences file stores the current profile (by uuid). The application then reads profiles from Application Data folder and activates the current profile. Each profile is stored in its own file and contains a list of project files. The project files are loaded and the document model (library) merges all project items into single lists/
+When the application launches, it reads its preferences from the Application Data folder. The preferences file stores the current profile (by uuid). The application then reads profiles from Application Data folder and activates the current profile. Each profile is stored in its own file and contains a list of project files. The project files are loaded and the document model (library) merges all project items into single lists.
 
 Profiles
 --------
