@@ -54,17 +54,17 @@ popd
 pushd nionswift-io
 python setup.py develop --no-deps
 popd
-pushd nionswift-instrumentation-kit --no-deps
-python setup.py develop
+pushd nionswift-instrumentation-kit
+python setup.py develop --no-deps
 popd
-pushd nionswift-video-capture --no-deps
-python setup.py develop
+pushd nionswift-video-capture
+python setup.py develop --no-deps
 popd
-pushd nionswift-eels-analysis --no-deps
-python setup.py develop
+pushd nionswift-eels-analysis
+python setup.py develop --no-deps
 popd
-pushd nionswift-experimental --no-deps
-python setup.py develop
+pushd nionswift-experimental
+python setup.py develop --no-deps
 popd
 ```
 ```
