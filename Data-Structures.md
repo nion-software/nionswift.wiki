@@ -2,10 +2,11 @@ _This page describes a feature planned for a future version of Nion Swift._
 
 # Summary
 
-Data structure/computation/application
+Data structure/algorithm/agent/computation/application object:
 
 - Input objects, values, lists, etc.
 - Output objects, values, lists, etc.
+- Dependencies (generalization of input objects)
 - Transactions
 - Cascade deletes
 - Delete notifications
@@ -19,3 +20,11 @@ Data structure/computation/application
 - Delete enabled (what should be deletable)
 - Version compatibility checking
 - Format migration 
+
+In addition, the object will present a UI:
+
+- Context sensitive (while selected, while acquiring, while dragging, etc.)
+- Inspector
+- Computation editor
+- Menu item (enabled/disabled, checked/unchecked, title, etc.)
+- Full custom UI
