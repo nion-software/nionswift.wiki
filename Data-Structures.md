@@ -28,3 +28,4 @@ In addition, the object will present a UI:
 - Computation editor
 - Menu item (enabled/disabled, checked/unchecked, title, etc.)
 - Full custom UI
+- Other UI objects (adjust display layer using an interval on another display item)
