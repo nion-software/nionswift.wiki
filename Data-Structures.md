@@ -24,6 +24,7 @@ Data structure/algorithm/agent/computation/application object:
 In addition, the object will present a UI:
 
 - Context sensitive (while selected, while acquiring, while dragging, etc.)
+- Help script that tells you what to do next
 - Inspector
 - Computation editor
 - Menu item (enabled/disabled, checked/unchecked, title, etc.)
