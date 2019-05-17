@@ -125,15 +125,17 @@ Importing folders; exporting folders. Watched folders.
 Project Properties
 ------------------
 All projects have properties:
-  - Locked (no data can be overwritten)
-  - Writeable (metadata can be written)
-  - Available (disk may be offline)
-  - Loaded (project may be tracked but explicitly not loaded)
+  - Locked vs unlocked (no data can be overwritten)
+  - Writeable vs read-only (metadata can be written)
+  - Available vs missing (disk may be offline)
+  - Loaded vs unloaded (project may be tracked but explicitly not loaded)
 
 A project index file has properties:
-  - Folder location (absolute or the project containing folder if None)
+  - Data folder locations (absolute or the project containing folder if None)
   - Read file types
   - Write file types (per data class: 1D, 2D, SI, 4d, EELS spectra, etc.)
+
+The project panel also tracks whether the project is active when building the visible display items.
 
 Data Item Discovery
 -------------------
@@ -196,3 +198,12 @@ New items that are created as a result of processing are placed into the same pr
 Acquisition always places items into the _Working_ project.
 
 If the user specifies a target project, then new items that would otherwise go into the _Working_ project will go into the target project.
+
+Implementation Notes
+--------------------
+
+**How are objects with the same UUID handled?**
+
+**How are modifications to read-only projects handled?**
+
+For instance, if a read-only project has a spectrum image and pick tool places a graphic for position on the read-only data item, what happens?
