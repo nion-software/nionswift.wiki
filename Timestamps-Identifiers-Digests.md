@@ -4,6 +4,8 @@ This describes the functional overview of the software. This document is a mix o
 
 Each object has a `created` and `modified` date. `created` is set once when the object is created. `modified` is updated when the object is changed.
 
+Timestamps are not generally copied when processing results in a new data item. The exception to this is during a snapshot, which is a special operation which explicitly makes an exact copy including timestamps.
+
 ## Identifiers
 
 Each object has a universally unique identifier (UUID) that is assigned when the object is created.
