@@ -1,7 +1,5 @@
 _This page describes a feature planned for Nion Swift 0.15._
 
-TODO: should project index files be able to track multiple directories or not?
-
 Organization
 ------------
 The application provides user profiles. Each profile has a list of projects. Each project is represented by an index file and subfolders or is a self contained file such as HDF5. Projects can be designated as application-wide and they will appear in all profiles. Read only projects can also be provided by a package.
@@ -14,15 +12,17 @@ The user activates a profile and is presented with panels for projects, collecti
 
 The projects panel shows all projects in the profile. The user can add and remove projects at any time.
 
-The projects panel will display badges for the following conditions: needs update, missing items, duplicate items, incomplete (references to items outside of itself), missing, unmounted.
+The projects panel will display badges for the following conditions: needs update, missing items, incomplete (references to items outside of itself), missing, unmounted.
 
 A special _Working_ project is required to put acquisition results and other items that don't get stored directly in another project. The Working project can either be configured to be application-wide or specific to a profile. The user is allowed to specify a location (so as to put in on an SSD drive, for instance) by using a menu item such as `Use as Working`.
 
 A special _Trash_ project may exist too.
 
-A future extension may allow a hierarchy of projects.
+The folder in which a project is stored establishes the hierarchy of projects. A future extension may use tags or another mechanism to establish an alternative view/hierarchy.
 
 The collections panel shows the collections for profile. Collections can be created and deleted. Deleting a collection will not delete the items within the collection. The user can add and remove items from a regular collection. The user can delete underlying items from both regular and smart collections.
+
+The filter associated with a smart collection can be edited.
 
 A special _All_ collection and a special _Current Session_ are predefined smart collections.
 
@@ -30,7 +30,7 @@ A future extension may allow a hierarchy of collections.
 
 When projects or collections are selected and have focus, the inspector provides the ability to change attributes about the selection.
 
-The filter panel allows the user to specify a filter. A filter can be saved as a smart collection. The filter panel includes an interface for text search, rating and flag search, and can be expanded with additional criteria.
+The filter panel allows the user to specify a filter. A filter can be saved permanently as a smart collection. The filter panel includes an interface for text search, rating and flag search, and can be expanded with additional criteria.
 
 The data panel shows the items in the selected project(s) or collection(s), filtered by the filter described in the filter section. Items may include data items, display items, connections, data structures, and computations.
 
@@ -204,6 +204,20 @@ Implementation Notes
 
 **How are objects with the same UUID handled?**
 
+If only the first item is used, should references be reconstituted if the first item is unloaded and now the second item is all that is left?
+
+If an item is loaded and a subsequent item is ignored, then the subsequent item is unloaded, how does the document model know which one was unloaded?
+
 **How are modifications to read-only projects handled?**
 
 For instance, if a read-only project has a spectrum image and pick tool places a graphic for position on the read-only data item, what happens?
+
+One potentially useful idea is to allow display modifiers (such as graphics or masks) to be added to a display using external objects (computations). So the graphic for a pick would be stored with the computation rather than directly on the display.
+
+But the user may want to edit the displays of read-only projects. Do these just get modified during the session but not written to disk?
+
+Read-only projects may require a shadow project and the user will probably need an option to snapshot a read-only project so that it can be modified.
+
+**How are smart collections edited?**
+
+Choices are to use the inspector or the filter panel.
