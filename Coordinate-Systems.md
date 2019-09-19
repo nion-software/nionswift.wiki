@@ -11,7 +11,7 @@ Coordinate systems describe a physical space in which data resides. Some example
 * energy coordinate system
 * time
 
-Data items can have a coordinate system for its sequence dimension, any set of collection dimensions, and the set of datum dimensions.
+Data items can have separate coordinate systems for its sequence dimension, any set of collection dimensions, and the set of datum dimensions.
 
 Multiple data items can share a single coordinate system.
 
