@@ -24,7 +24,7 @@ conda activate developer
 ```
 ```
 cd C:\NionApps
-mkdir Developer\trunk
+mkdir Developer\master
 cd Developer\trunk
 ```
 ```
