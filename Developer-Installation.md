@@ -25,7 +25,7 @@ conda activate developer
 ```
 cd C:\NionApps
 mkdir Developer\master
-cd Developer\trunk
+cd Developer\master
 ```
 ```
 git clone https://github.com/nion-software/nionutils.git
@@ -79,7 +79,7 @@ popd
 ```
 - install PyCharm CE, run with defaults
 - configure interpreter to point to conda developer environment
-- configure the project to point to Developer\trunk
+- configure the project to point to Developer\master
 - add configuration (Python)
 - Windows script: `C:\NionApps\Miniconda3\envs\developer\Scripts\nionswift-script.py`
 - macOS script: `/path/to/miniconda3/envs/test/bin/nionswift-tool`
