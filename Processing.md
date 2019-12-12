@@ -184,6 +184,36 @@ More than one computation per item?
 
 # Discussions
 
+## 2019-12-11
+
+Computation should also specify how they modify it related coordinate system. Pick relates to display interval. Map 4d image relates to collection index.
+
+Change all scripts to use direct item. Allowed most flexibility. Source you're merely indicates type of listener.
+
+Composite operations. Allow map to take any operation with input of one of its datum and reduced it. Can work in sequence or collection. But start with scalar functions? Also allow regular computations to include multiple steps, like originally thought.
+
+Computations window. Allow listing of all computations. Menu item to show computations associated with a particular item.
+
+Change data panel to list all items. Data items are a row with all display, etc. Same with computations and data structures. Don't list connections. Quickly filter for displays. Show progress or activity for computations.
+
+Item references and item reference lists in data structures. General data structure editor.
+
+Registered reduction functions must allow a UI. For instance dark subtraction requires another image.
+
+Registered functions and things in packages that are persistent should include a URL for their package home page.
+
+Could reduce be implicit in all operations? Doing FFT on collection does it for everything. FFT3d is separate. Sum to scalar. Function must limit itself to 1d or 2d and have a flag that says "is collection compatible". Some registered functions can provide the collection aware version for efficiency.
+
+Computations should register their UI separately? Either way, the handler for the computations could be implicit, so user only writes the UI itself. Maybe. Or standard handler can se be injected into custom handler is necessary.
+
+Reduction computations should specify input requirements and output style. For instance FFT takes 1d, 2d and can produce hermitian or complex. All combinations should be iterated. This allows chaining of functions in one image. Should also define coordinate system transformation.
+
+Some algorithms should be able to pick specific algorithm on the fly - pick a point vs pick sum a mask. User should be able to change the mask on the fly.
+
+User should have a way to pick on the result of a map operation to pick the 2d or 1d item from the source.
+
+Picking and doing an operation should be back computed on every pixel of source. Background subtraction.
+
 ## 2018-02-03
 ```
 spectrum = pick_fn(spectrum_image, mask)
