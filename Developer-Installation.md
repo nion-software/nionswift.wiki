@@ -19,7 +19,7 @@ Next, ensure that the [Visual C++ Redistributables for VS 2015](https://www.micr
 - Install conda (`C:\NionApps\Miniconda3`)
 ```
 C:\NionApps\Miniconda3\Scripts\Activate.bat
-conda create -n developer scipy pytz h5py imageio pillow tzlocal -y
+conda create -n developer python=3.7 scipy pytz h5py imageio pillow tzlocal -y
 conda activate developer
 ```
 ```
