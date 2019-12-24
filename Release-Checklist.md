@@ -2,6 +2,8 @@ One way of using this checklist is to copy it to another page for a specific rel
 
 * [ ] Tests pass on all platforms.
 * [ ] Basic user testing on all platforms.
+* [ ] Performance tests (FFT during live acquisition).
+* [ ] Memory tests (leaks during live acquisition).
 * [ ] Camera and Scan tests pass on all platforms.
 * [ ] Camera and Scan memory leaks have been checked (overnight).
 * [ ] Essential applications tested (tuning, click-to-shift, eels-analysis, zlp-measurement, drift-measurement).
