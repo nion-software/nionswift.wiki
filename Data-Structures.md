@@ -15,6 +15,7 @@ Data structure/algorithm/agent/computation/application object:
 - Discovery (init, setup, delete after reload)
 - Scheduling, threading
 - Undo handling
+- Data updating (full and partial)
 - Reference counting
 - Copying (what needs to be copied)
 - Delete enabled (what should be deletable)
