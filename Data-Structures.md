@@ -21,6 +21,7 @@ Data structure/algorithm/agent/computation/application object:
 - Delete enabled (what should be deletable)
 - Version compatibility checking
 - Format migration 
+- Progress
 
 In addition, the object will present a UI:
 
