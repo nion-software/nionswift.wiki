@@ -168,6 +168,18 @@ Ways to reduce data from one form to another
 - Mask
 - Fourier mask
 
+## Algorithms
+
+### Windowing
+
+Should 1D windows be applied along rows and columns? Or should a 1D window be applied radially? If radially, should unequal dimensions be stretched to a square or treated as square pixels? How should the overall results be normalized?
+
+Reference: https://holometer.fnal.gov/GH_FFT.pdf
+
+Reference: https://dsp.stackexchange.com/questions/36221/scaling-for-a-2d-hanning-window
+
+Reference: https://en.wikipedia.org/wiki/Two_dimensional_window_design
+
 # User Interface
 
 ## Scripting API
