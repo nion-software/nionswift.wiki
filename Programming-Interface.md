@@ -21,3 +21,19 @@ The UI should always run on the main thread and always be fast.
 Data processing should be run on a thread and can be time consuming.
 
 The API should provide straightforward mechanisms for ensuring proper thread usage.
+
+## Processing Components
+
+Processing components are meant to be isolated extensions implementing processing variations.
+
+Some guidelines:
+
+- Processing may need to support partial updating, cancellation, progress reporting, and parallelization.
+
+- A component should be extendible, handle missing methods, and easy for component implementors.
+
+- The component itself it shared between instances. So an instance of the component could be representing by a dict.
+
+- Optional methods could return False if they are not implemented; or they could just not be implemented.
+
+- Facilitate future arguments by accepting `**kwargs` at the end of each function.
