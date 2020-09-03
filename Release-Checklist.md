@@ -3,7 +3,7 @@
 One way of using this checklist is to copy it to another page for a specific release and then go through the checkboxes.
 
 * [ ] Tests pass on all platforms.
-* [ ] Manual tests pass on all platforms [Test Cases](#test-cases)
+* [ ] Manual tests pass on all platforms [Test Cases](#test-cases) with both tool and pyqt.
 * [ ] Basic user testing on all platforms.
 * [ ] Performance tests (FFT during live acquisition).
 * [ ] Memory tests (leaks during live acquisition).
