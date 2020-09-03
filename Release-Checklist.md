@@ -1,3 +1,5 @@
+## Release Checklist
+
 One way of using this checklist is to copy it to another page for a specific release and then go through the checkboxes.
 
 * [ ] Tests pass on all platforms.
@@ -37,3 +39,17 @@ The general procedure for releases is to make the changes, then update the versi
 Releasing the launchers is more complex. First make the changes, update the versions, let the build run, and finally tag the version, which will upload it to GitHub.
 
 Next the launchers must be manually downloaded to the tool directory on each platform and `conda build .` on the tool (be sure to update the versions in the tool too). The `conda build .` must be done for each version of Python. There are launchers/tools for both NionUI and NionSwift.
+
+## Test Cases
+
+Some tests are difficult to automate. These are instructions for those tests.
+
+#### Launch First Time
+
+- [ ] Remove profiles and clear application settings
+- [ ] Launch and make sure New Project dialog appears
+
+#### Launch with No Project Cancels
+
+- [ ] Set `project_reference` to `None` in `Application.start`.
+- [ ] Launch Swift and hit Cancel in choose project window. Application should quit.
