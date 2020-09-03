@@ -48,19 +48,16 @@ Some tests are difficult to automate. These are instructions for those tests.
 #### Launch First Time
 
 - [ ] Remove profiles and clear application settings
-- [ ] Launch and make sure New Project dialog appears
+- [ ] Launch. Choose project window should appear. Cancel. Application should quit.
 
-#### Launch with No Project Cancels
-
-- [ ] Set `project_reference` to `None` in `Application.start`.
-- [ ] Launch Swift and hit Cancel in choose project window. Application should quit.
-
-#### Launch with No Project then New Project Cancels
+#### Launch with No Project
 
 - [ ] Set `project_reference` to `None` in `Application.start`.
-- [ ] Launch Swift and hit New in choose project window. Now hit Cancel in New Project dialog. Application should quit.
-
-#### Launch with No Project then New Project then Choose Directory Cancels and Succeeds
-
-- [ ] Set `project_reference` to `None` in `Application.start`.
-- [ ] Launch Swift and hit New in choose project window. Now hit Choose in New Project dialog. Cancel. Then Choose. Then Select. Application should not quit. Not Cancel New Project dialog. Application should quit.
+- [ ] Launch. Choose project window should appear. Cancel. Application should quit.
+- [ ] Launch. New. New project window should appear. Cancel. Application should quit.
+- [ ] Launch. New. Choose. Cancel. Application should not quit. Cancel. Application should quit.
+- [ ] Launch. New. Choose. Cancel. Choose. Select. Application should not quit. Cancel. Application should quit.
+- [ ] Launch. Open. Open dialog should appear. Cancel. Application should quit.
+- [ ] Launch. Open. Select project. Application should open project. Close window. Application should quit.
+- [ ] Launch. Double click recent. Application should open project. Close window. Application should quit.
+- [ ] Launch. Select recent. Open Recent. Application should open project. Close window. Application should quit.
