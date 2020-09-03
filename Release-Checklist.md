@@ -3,6 +3,7 @@
 One way of using this checklist is to copy it to another page for a specific release and then go through the checkboxes.
 
 * [ ] Tests pass on all platforms.
+* [ ] Manual tests pass on all platforms [Test Cases](#test-cases)
 * [ ] Basic user testing on all platforms.
 * [ ] Performance tests (FFT during live acquisition).
 * [ ] Memory tests (leaks during live acquisition).
@@ -53,3 +54,8 @@ Some tests are difficult to automate. These are instructions for those tests.
 
 - [ ] Set `project_reference` to `None` in `Application.start`.
 - [ ] Launch Swift and hit Cancel in choose project window. Application should quit.
+
+#### Launch with No Project then New Project Cancels
+
+- [ ] Set `project_reference` to `None` in `Application.start`.
+- [ ] Launch Swift and hit New in choose project window. Now hit Cancel in New Project dialog. Application should quit.
