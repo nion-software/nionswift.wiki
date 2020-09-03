@@ -59,3 +59,8 @@ Some tests are difficult to automate. These are instructions for those tests.
 
 - [ ] Set `project_reference` to `None` in `Application.start`.
 - [ ] Launch Swift and hit New in choose project window. Now hit Cancel in New Project dialog. Application should quit.
+
+#### Launch with No Project then New Project then Choose Directory Cancels and Succeeds
+
+- [ ] Set `project_reference` to `None` in `Application.start`.
+- [ ] Launch Swift and hit New in choose project window. Now hit Choose in New Project dialog. Cancel. Then Choose. Then Select. Application should not quit. Not Cancel New Project dialog. Application should quit.
