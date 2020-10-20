@@ -18,3 +18,4 @@ If you are submitting a pull request, you can expect the following.
 - The code base has purposely limited upstream requirements (e.g. numpy, scipy) and your code should typically not depend on any Python package not already included. This can be discussed on a case by case basis, but the bar is high for inclusion of a new dependency.
 - Your code must pass existing regression tests on all supported platforms and configurations with minimal modifications to existing tests and must include reasonable test cases for its own new behavior.
 - If your code is rejected, we may suggest expanding the public API so that your code can be implemented as a extension package.
+- Each commit should focus on one specific change and should not include extraneous formatting changes. Commit messages should follow the standard Git commit format (one line up to approx. 100 characters, followed by blank line, followed by explanation split into 100 character lines).
