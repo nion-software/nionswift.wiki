@@ -177,7 +177,7 @@ cascade.
 
 A data item which is the only dependency of a graphic recursively includes the graphic in the cascade.
 
-A computation where all inputs are deleted or any output is deleted is recursively included in the cascade.
+A computation where any required input is deleted or any output is deleted is recursively included in the cascade.
 
 If the item is a data item with a single display item, the display item is recursively included in the cascade.
 
