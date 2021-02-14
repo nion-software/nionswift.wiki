@@ -5,6 +5,22 @@ If you are a Nion Swift user or developer, there are many ways to contribute to 
 - Isolate problems with UI, features, or performance and write tests
 - Contribute source code
 
+If you are submitting an issue, please try to answer these common questions.
+
+- What version of Swift are you running?
+- How has Swift been installed?
+- What is the underlying Python environment?
+- What packages is Swift running?
+- How can the issue be reproduced?
+- What is the motivation behind the feature request?
+- Can this be reproduced on a new minimal project file?
+
+For performance issues.
+
+- What are the specs of the machine (CPU/memory/storage-type)?
+- Is there a particular action that seems particularly sluggish?
+- Is it always sluggish (i.e. immediately after launch) or does it slowly get worse?
+
 If you are contributing source code, please be aware of the following decision points.
 
 - Can you implement your custom code using the Nion Swift public API? If so, this is the good way to have custom code that will be compatible with future versions.
