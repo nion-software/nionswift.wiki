@@ -3,9 +3,9 @@
 One way of using this checklist is to copy it to another page for a specific release and then go through the checkboxes.
 
 * [ ] Tests pass on all platforms.
-* [ ] Manual tests pass on all platforms [Test Cases](#test-cases) with both tool and pyqt.
-* [ ] Basic user testing on all platforms.
-* [ ] Performance tests (FFT during live acquisition).
+* [ ] [Manual tests](#manual-tests) pass on all platforms with both tool and pyqt.
+* [ ] [Functionality Tests](#functionality-tests) on all platforms.
+* [ ] [Performance tests](#performance-tests) on all platforms.
 * [ ] Memory tests (leaks during live acquisition).
 * [ ] Camera and Scan tests pass on all platforms.
 * [ ] Camera and Scan memory leaks have been checked (overnight).
@@ -33,17 +33,19 @@ One way of using this checklist is to copy it to another page for a specific rel
 
 ## CI instructions
 
-The Python packages and the launchers (NionUI, NionSwift) are built on Travis (macOS, Linux) and AppVeyor (Windows). Tagged Python library releases are uploaded automatically to PyPI (configured in the `.travis.xml` file). Tagged launchers are uploaded to GitHub (configured in `.travis.xml` and `appveyor.xml`).
+The Python packages and the launcher tools are built on GitHub actions. Tagged Python library releases are uploaded automatically to PyPI. Tagged releases are uploaded to GitHub automatically. Tagged releases must be uploaded to the conda `nion` channel manually. `conda-forge` releases are automatic but will require merge confirmation on GitHub.
 
-The general procedure for releases is to make the changes, then update the version in the various places (typically: `setup.py`, `meta.yaml`, `CHANGES`, etc.), then commit and let travis build. When the build succeeds, tag the release and push the tags. When that build succeeds, use a `conda-build` environment to `conda build .` and then upload to the Anaconda website to make the build available via conda.
+The general procedure for releases is to make the changes, then update the version in the various places (typically: `setup.cfg`, `meta.yaml`, `CHANGES`, etc.), then commit and let the CI build. When the build succeeds, tag the release and push the tags. When that build succeeds, use a `conda-build` environment to `conda build .` and then upload to the Anaconda website to make the build available via conda.
 
-Releasing the launchers is more complex. First make the changes, update the versions, let the build run, and finally tag the version, which will upload it to GitHub.
+Releasing the launchers is more complex. First make the changes, update the versions, let the build run, and finally tag the version, which will upload it to GitHub. Then a launchers must be manually uploaded to PyPI and conda `nion` channel.
 
-Next the launchers must be manually downloaded to the tool directory on each platform and `conda build .` on the tool (be sure to update the versions in the tool too). The `conda build .` must be done for each version of Python. There are launchers/tools for both NionUI and NionSwift.
+Finally, installers need to be build on Windows and Mac by updating version numbers (no tags required). Then the resulting artifacts can be downloaded from GitHub actions (Azure) and uploaded manually to the nion FTP site.
 
 ## Test Cases
 
 Some tests are difficult to automate. These are instructions for those tests.
+
+### Manual Tests
 
 #### Launch First Time
 
@@ -61,3 +63,23 @@ Some tests are difficult to automate. These are instructions for those tests.
 - [ ] Launch. Open. Select project. Application should open project. Close window. Application should quit.
 - [ ] Launch. Double click recent. Application should open project. Close window. Application should quit.
 - [ ] Launch. Select recent. Open Recent. Application should open project. Close window. Application should quit.
+
+### Functionality Tests
+
+- [ ] Observe the UI for any changes/anomalies/artifacts
+- [ ] Resize display panels and windows
+- [ ] Dock/undock panels (triple click on header to dock)
+- [ ] Run the application on Windows different text scaling
+- [ ] Run the application on multiple monitors with different text scaling
+- [ ] Acquisition should update display panels for camera, scan, and line plot style acquisition
+- [ ] Export and import data
+- [ ] Complex acquisition such as SI or multi-SI should behave as expected
+- [ ] Try various parts of UI from [User Guide](https://nionswift.readthedocs.io/en/latest/user_guide.html#user-guide)
+
+### Performance Tests
+
+- [ ] Latency tests (Alt+Shift+L) on camera, scan, and line plot acquisitions.
+- [ ] Frame rate tests (Alt+Shift+F) on camera, scan, and line plot acquisitions.
+- [ ] Dragging a line profile should feel smooth with no stutter.
+- [ ] FFT on live camera should not use up too much processor.
+- [ ] Background subtraction on pick on spectrum image should update smoothly when dragging background interval.
