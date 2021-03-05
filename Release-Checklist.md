@@ -81,5 +81,6 @@ Some tests are difficult to automate. These are instructions for those tests.
 - [ ] Latency tests (Alt+Shift+L) on camera, scan, and line plot acquisitions.
 - [ ] Frame rate tests (Alt+Shift+F) on camera, scan, and line plot acquisitions.
 - [ ] Dragging a line profile should feel smooth with no stutter.
+- [ ] New layout 2x2 with top-right and bottom-left as 5x4 should resize smoothly.
 - [ ] FFT on live camera should not use up too much processor.
 - [ ] Background subtraction on pick on spectrum image should update smoothly when dragging background interval.
