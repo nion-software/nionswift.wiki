@@ -67,7 +67,7 @@ Some tests are difficult to automate. These are instructions for those tests.
 ### Functionality Tests
 
 - [ ] Observe the UI for any changes/anomalies/artifacts
-- [ ] Resize display panels and windows
+- [ ] Resize display panels and windows, undo complicated panel layouts and ensure no drawing anomalies
 - [ ] Dock/undock panels (triple click on header to dock)
 - [ ] Run the application on Windows different text scaling
 - [ ] Run the application on multiple monitors with different text scaling
