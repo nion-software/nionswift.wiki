@@ -48,3 +48,5 @@ Please do NOT submit Word documents or any other formatted text such as RTF, PDF
 Documentation should be written in standard English with proper spelling and punctuation. If you find documentation which does not adhere to this standard, please file an issue or submit a pull request with the change.
 
 TODO: Image styles. Mac preferred. Describe scaling requirements.
+
+TODO: Header styles. What are the valid header levels?
