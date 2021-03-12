@@ -50,3 +50,6 @@ Documentation should be written in standard English with proper spelling and pun
 TODO: Image styles. Mac preferred. Describe scaling requirements.
 
 TODO: Header styles. What are the valid header levels?
+
+TODO: How to denote menu items and key accelerators? Use Control/Command for Win-Linux/macOS.
+
