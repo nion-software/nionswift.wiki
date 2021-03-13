@@ -47,6 +47,8 @@ Please do NOT submit Word documents or any other formatted text such as RTF, PDF
 
 Documentation should be written in standard English with proper spelling and punctuation. If you find documentation which does not adhere to this standard, please file an issue or submit a pull request with the change.
 
+As a quick stand-in for Nion Swift specific styles, the Blender [style guide](https://docs.blender.org/manual/en/latest/about/contribute/guides/writing_guide.html) and [markup guide](https://docs.blender.org/manual/en/latest/about/contribute/guides/markup_guide.html) are useful starting points.
+
 TODO: Image styles. Mac preferred. Describe scaling requirements.
 
 TODO: Header styles. What are the valid header levels?
