@@ -1,0 +1,43 @@
+List of main areas of technology in Nion Swift project
+
+- Installer and packaging
+- UI tools
+- Build infrastructure, conda-forge
+- Documentation
+- Testing
+- Change notification, data model
+- Persistence
+- Computation pipeline
+- Data generator
+- Data and project file formats
+- Import/export
+- API and plug-ins and documentation
+- Script console, run script
+- Display pipeline
+- Line plot displays
+- Raster displays
+- Thumbnails and histogram
+- Inspectors
+- Workspaces
+- Calibrations, reference frames
+- Graphics
+- Fourier Filtering
+- Performance: processing and display
+- Backwards and forward compatibility
+- Undo
+- Metadata handling
+- Tables (future)
+- Actions and action recorder
+- Notification/message center (future)
+- Acquisition pipeline
+- Acquisition view, sequence, sync'd, etc.
+- Camera and scan abstractions
+- Device implementations
+- User interface programming, declarative
+- User documentation
+- Instrument abstraction
+- Microscope/camera/scan simulator
+- Graphing library integration (matplotlib)
+- Processing integration (HyperSpy)
+- EELS analysis
+- Social presence (Twitter, mailing list, discussions)
