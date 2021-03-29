@@ -2,7 +2,19 @@ This guide assumes you are familiar with the Python path and Python environments
 
 There are a few installation techniques and file layouts to use when installing Nion Swift. This one assumes you will be installing for development.
 
-## How Swift is Launched
+## Nion Swift Library Structure
+
+The Nion Swift project is broken into several distinct libraries.
+
+- [`nionswift`](https://github.com/nion-software/nionswift/) contains the Nion Swift application. It utilizes the libraries below.
+- [`nionutils`](https://github.com/nion-software/nionutils/) contains utility functions that are used by other libraries, but not Nion Swift specific.
+- [`niondata`](https://github.com/nion-software/niondata/) contains the data algorithms and works in conjunctions with NumPy and Scipy.
+- [`nionui`](https://github.com/nion-software/nionui/) contains a general Pythonic user interface API that is used for Nion Swift, but not Nion Swift specific.
+- [`nionswift-io`](https://github.com/nion-software/nionswift-io/) contains file handlers for importing/exporting data.
+- [`nionswift-instrumentation-kit`](https://github.com/nion-software/nionswift-instrumentation-kit/) contains acquisition related user interface and algorithms.
+- [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) contains a Python launcher based on Qt/C++ with high performance display (threaded, low latency, high throughput).
+
+## How Nion Swift is Launched
 
 Nion Swift is a Python program running within an application launcher. There are a few different launchers available for different purposes.
 
