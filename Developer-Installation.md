@@ -25,13 +25,16 @@ Nion Swift is a Python program running within an application launcher. There are
 
 ## Python Environments
 
-First you should install either [Miniconda](https://conda.io/miniconda.html) (smaller, bare bones) or [Anaconda](https://www.anaconda.com/download/) (larger, everything included) to your system. If you are running on Windows, `C:\Miniconda3` is a suggested installation directory.
+Nion Swift can be installed and launched using several Python environments and flavors.
 
-Next, decide whether to install to the root Python environment or a custom environment. If you will be running multiple versions of Nion Swift during development or if you want to keep the stable production version separate  from the development version, it may be helpful to install into either a custom environment or a separate environment.
+- Using [Miniconda](https://conda.io/en/master/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge) and the `conda-forge` installation channel. This is useful when you need the latest versions of common libraries.
+- Using [PyPI](https://pypi.org/). This is usually installed into a Python virtual environment. This is useful when you do not want to use a `conda` based installation.
+- Using [Anaconda](https://www.anaconda.com/products/individual)/[Miniconda](https://conda.io/en/master/miniconda.html) and the `nion` installation channel. This is useful when you want to use an Anaconda official installation.
+- Using an installer (currently only available for Windows and macOS). The installer includes a full Python environment based on the official Python distribution and the PyPI packages. This is experimental and currently difficult to extend with custom packages.
 
-If you are installing in a custom environment (using `conda create` for instance), be sure to install `pip` *at the time you create the environment*. Failing to do so will inherit `pip` from the `root` environment and will not fully isolate your installation.
+Once you have decided on your environment, you should activate it and create a virtual environment in which to install Nion Swift. The instructions below assume a `conda-forge` installation using Miniconda.
 
-Next, ensure that the [Visual C++ Redistributables for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) is installed.
+On Windows, ensure that the [Visual C++ Redistributables for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) is installed.
 
 ### Installation Notes
 
