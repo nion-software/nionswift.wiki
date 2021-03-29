@@ -2,7 +2,16 @@ This guide assumes you are familiar with the Python path and Python environments
 
 There are a few installation techniques and file layouts to use when installing Nion Swift. This one assumes you will be installing for development.
 
-## Installing Python
+## How Swift is Launched
+
+Nion Swift is a Python program running within an application launcher. There are a few different launchers available for different purposes.
+
+- [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) is the recommended launcher. It is a native C++ program that provides high performance display capabilities for everyday use.
+- `PySide2` utilizes the official Qt Python bindings to launch Nion Swift. It is native C++ for the Qt part but does not provide high performance display capabilities. However, it is useful for launch Nion Swift with a Python debugger; and for prototyping Qt-based changes to eventually go into `nionswift-tool`. The [`PyQtProxy.py`](https://github.com/nion-software/nionui/blob/master/nion/ui/PyQtProxy.py) file implements the bulk of the underlying UI in Python when launching using this technique.
+- `PyQt5` is an alternative set of Qt Python bindings to launch Nion Swift. It is similar in functionality to `PySide2` but from a 3rd party instead of the Qt Company.
+- [`nionui-tool`](https://github.com/nion-software/nionui-tool) is the underlying C++ launcher on which `nionswift-tool` is based. It is nearly identical except for the executable name, icon, and default Python application. This would be the place for development of the launcher tool itself.
+
+## Python Environments
 
 First you should install either [Miniconda](https://conda.io/miniconda.html) (smaller, bare bones) or [Anaconda](https://www.anaconda.com/download/) (larger, everything included) to your system. If you are running on Windows, `C:\Miniconda3` is a suggested installation directory.
 
