@@ -37,6 +37,12 @@ The new data items can support more complex organization. Key features include:
 - Attachable storage handler, ndata, hdf5, zarr, etc.
   - Supports partial paging to memory/disk
 - Fully observable (data, properties, insert/remove, etc.)
+- Data item is an interface with specific drivers for implementation
+- Drivers should have the ability to:
+  - Be local or remote with optimizations
+  - Slice and reduce optimizations
+  - Asynchronous access that may not occur instantly
+  - Pipelined updates (partial data updates)
 - Improved definition of formal vs informal attributes.
 - Formal attributes:
   - Units, dimension scales, reference frames
