@@ -45,7 +45,8 @@ The new data items can support more complex organization. Key features include:
   - Pipelined updates (partial data updates)
 - Improved definition of formal vs informal attributes.
 - Formal attributes:
-  - Units, dimension scales, reference frames
+  - Units (nm, ms, etc.), dimension scales, quantity type (length, time, etc.), reference frames
+  - Domain (time or space vs frequency)
   - Provenance
   - Validity/timestamp of arbitrary data slices
     - Part of data from one scan, part from another.
