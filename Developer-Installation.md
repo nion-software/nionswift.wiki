@@ -94,13 +94,7 @@ popd
 ```
 conda install -c nion nionswift-tool
 ```
-- Copy the DLL files to Python environment
-```
-git clone https://github.com/nion-software/nion-instrumentation.git
-pushd nion-instrumentation
-python setup.py develop --no-deps
-popd
-```
+- Copy the DLL files to Python environment (if installing for acquisition).
 - install PyCharm CE, run with defaults
 - configure interpreter to point to conda developer environment
 - configure the project to point to Developer\main
