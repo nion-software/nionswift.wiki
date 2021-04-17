@@ -99,9 +99,19 @@ popd
 conda install -c nion nionswift-tool
 ```
 - Copy the DLL files to Python environment (if installing for acquisition).
+
+### Running with PyCharm CE
+
 - install PyCharm CE, run with defaults
-- configure interpreter to point to conda developer environment
-- configure the project to point to Developer\main
+- configure the Python interpreter to point to your developer environment
+- create a new project using the directory `Developer\main`
 - add configuration (Python)
 - Windows script: `C:\NionApps\Miniconda3\envs\developer\Scripts\nionswift-script.py`
 - macOS script: `/path/to/miniconda3/envs/test/bin/nionswift-tool`
+
+### Running with Visual Studio
+
+### Running with the command line
+
+- Activate your Python environment with Swift installed
+- `nionswift` from command line
