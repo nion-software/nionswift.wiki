@@ -36,7 +36,9 @@ Once you have decided on your environment, you should activate it and create a v
 
 On Windows, ensure that the [Visual C++ Redistributables for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) is installed.
 
-On Linux, if you are launching with `nionui-tool` or `nionswift-tool`, ensure that `qt5-default` is installed. `sudo apt-get install qt5-default`.
+On Linux, if you are launching with `nionui-tool` or `nionswift-tool`, ensure that `qt5-default` is installed.
+
+`sudo apt-get install qt5-default`.
 
 ### Installation Notes
 
