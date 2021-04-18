@@ -37,12 +37,14 @@ The new data items can support more complex organization. Key features include:
 - Attachable storage handler, ndata, hdf5, zarr, etc.
   - Supports partial paging to memory/disk
 - Fully observable (data, properties, insert/remove, etc.)
-- Data item is an interface with specific drivers for implementation
-- Drivers should have the ability to:
+- Data item is an interface with storage and memory drivers for implementation
+- Storage and memory drivers should have the ability to:
   - Be local or remote with optimizations
   - Slice and reduce optimizations
   - Asynchronous access that may not occur instantly
   - Pipelined updates (partial data updates)
+  - Use the GPU
+  - Specify a primary in-memory storage mechanism (numpy array, pandas table, h5py memory mapped, gpu, etc.)
 - Improved definition of formal vs informal attributes.
 - Formal attributes:
   - Units (nm, ms, etc.), dimension scales, quantity type (length, time, etc.), reference frames
