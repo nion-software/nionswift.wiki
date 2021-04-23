@@ -9,6 +9,7 @@
 # Developer Information
 
 * [Python Primer](Python-primer)
+* [Contributing](Contributing)
 * [Developer Installation](Developer-installation)
 
 # Specifications
