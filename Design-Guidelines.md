@@ -9,11 +9,15 @@ This gives design guidelines for the software.
 * `DrawingContext` is low level drawing for canvas items.
 * As much as possible, create standalone drawing functions that do not depend on other objects.
 
-## Actions and Menu Items
+## Actions, Menu Items, Key Handling
 
 * Encapsulate user actions into `Action` objects.
 * Actions get decorated with titles, icons, key overloads, etc.
 * Support undo. Prefer "undo log" over "undoable command" when possible.
+* For key handling in a context (e.g. raster image), use Window to translate key to action.
+* Prefer to make changes to model using actions rather than directly.
+* Allows for configurable key mapping, recording, encapsulation, etc.
+* Handle keys in panels and dialogs traditionally; but use actions where possible.
 
 ## Data Model
 
