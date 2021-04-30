@@ -18,6 +18,7 @@ This gives design guidelines for the software.
 * Prefer to make changes to model using actions rather than directly.
 * Allows for configurable key mapping, recording, encapsulation, etc.
 * Handle keys in panels and dialogs traditionally; but use actions where possible.
+* Action icons should have an SVG source (in artwork directory) and be rendered to 64x48 PNG for high resolution displays.
 
 ## Data Model
 
