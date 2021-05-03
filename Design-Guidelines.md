@@ -9,6 +9,12 @@ This gives design guidelines for the software.
 * `DrawingContext` is low level drawing for canvas items.
 * As much as possible, create standalone drawing functions that do not depend on other objects.
 
+## Responsiveness
+
+- Anything running in periodic (including async tasks) should complete quickly (< 10ms, preferably faster).
+- Move long running code to threads.
+- Do not use spin loops. Use other threading primitives instead. Loops are ok with a sleep.
+
 ## Actions, Menu Items, Key Handling
 
 * Encapsulate user actions into `Action` objects.
@@ -47,12 +53,24 @@ The cursor position is an example of a dockable panel.
 
 The computation editor is an example of a floating panel. 
 
+## API
+
+- In libraries and other public API, try to keep existing functions working for backwards compatibility.
+- Adding arguments with default values to end of parameter list or keyword only parameters is usually ok.
+- For callbacks, prefer to always define `**kwargs` to allow for additional future arguments.
+- Use `dict` with a `version` key to introduce strong separation between modules instead of importing modules.
+- If using classes and it is not possible to maintain backwards compatibility...
+- Migrate to new API using code like `from nion.data import ABC2 as ABC` or `from nion.data2 import ABC`
+
+## Testing
+
+- Write tests for any non-obvious code. Tests not only provide regression tests, but also code explanation.
+- New code or bugs can be tested by writing failing test, adding feature/fixing bug, and ensuring test passes with new code.
+- Before commit, it is useful to confirm test fails with old code and succeeds with new code.
+
 ## TODO
 
 - Plug-in components.
 - Color themes.
-- Testing. Fail then work.
-- Periodic. Threading. UI responsiveness.
 - Notifications.
-- API policy.
 - Architectural decision records.
