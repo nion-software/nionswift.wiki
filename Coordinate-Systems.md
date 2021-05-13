@@ -26,6 +26,8 @@ A coordinate system can be calibrated, discrete or continuous, or fractional / n
 
 Are coordinate systems separate from calibrations? Are they separate from reference frames?
 
+Applications may not know required coordinate systems ahead of time; so adding adding / removing coordinate systems should be possible.
+
 ## Calibrations
 
 Calibrations describe a mapping between a pixel coordinate and a coordinate system. They are typically comprised of an offset, scale, and units and transform values according to `x' = x * scale + offset`.
