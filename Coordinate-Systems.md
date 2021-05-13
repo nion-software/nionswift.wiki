@@ -6,8 +6,6 @@ _This page is a work in progress._
 
 A reference frame describes a set of coordinate systems.
 
-Applications need to have a variety of mechanisms for specifying coordinates and storing them persistently. In some cases, an application requires a physical coordinate, such as 0eV for a channel graphic highlighting the zero loss peak. In other cases, an application requires a pixel coordinate, such as this pixel on this detector is non-responsive. And in other cases, an application requires a fractional coordinate, such as this area represents 25% of an image.
-
 Reference frames are composed of axes. The axes may be dependent (spatially related) or independent (angle + energy).
 
 Reference frames may be common to multiple data arrays. For example, a scan may produce multiple channels of data that shares a reference frame. Axes within different reference frames may be related also. For example, a 2D image summed in one dimension will share the other dimension with the 2D image.
@@ -20,46 +18,30 @@ Reference frames may not align with image axes, i.e. a reference frame may be ro
 
 ## Coordinate System
 
-* sample coordinate system
-* scan context coordinate system
-* scan sub-scan coordinate system
-* line profile coordinate system
-* energy coordinate system
-* time
+A coordinate system is a component of a reference frame that can describe how coordinates are used. (?)
 
-Data items can have separate coordinate systems for its sequence dimension, any set of collection dimensions, and the set of datum dimensions.
+A coordinate system can be calibrated, discrete or continuous, or fractional / normalized.
 
-Multiple data items can share a single coordinate system.
-
-Coordinate systems may be related to each other in simple or complex ways. A simple way might be a subarea of another coordinate system. A complex way might be a spatial coordinate system at a particular point of another angular coordinate system.
+Are coordinate systems separate from calibrations? Are they separate from reference frames?
 
 ## Calibrations
 
-Calibrations describe a mapping between a pixel coordinate and a coordinate system.
+Calibrations describe a mapping between a pixel coordinate and a coordinate system. They are typically comprised of an offset, scale, and units and transform values according to `x' = x * scale + offset`.
 
 Calibrations may be used to display calibrated coordinates to users.
 
-Coordinate systems may provide several equivalent mappings depending on available metadata. Examples include spatial, angular, and temporal. Each mapping may have additional options, e.g. origin, discreet vs continuous.
+## Coordinates and Metrics
 
-### Calibration Display Styles
+Coordinate is a point within a coordinate system. Metric is a distance within a coordinate system.
 
-* Pixel (integer)
-* Pixel (floating point)
-* Fractional
-* Calibrated (default)
-* Calibrated (spatial)
-* Calibrated (angular)
-* Calibrated (temporal)
+Applications need to have a variety of mechanisms for specifying coordinates and storing them persistently. In some cases, an application requires a physical coordinate, such as 0eV for a channel graphic highlighting the zero loss peak. In other cases, an application requires a pixel coordinate, such as this pixel on this detector is non-responsive. And in other cases, an application requires a fractional coordinate, such as this area represents 25% of an image.
 
-### Origins
+Coordinates need to be associated with a coordinate system and, in turn, a reference frame.
 
-* Top-left origin
-* Center origin
+Shapes, such as points or rectangles, use multiple coordinates - so what is the best way to represent coordinates sharing a common reference frame? Shapes may have multiple natural representations: a pixel rectangle should be specified as width/height from a reference point and have zero rotation; whereas a rotatable mask rectangle may be specified as a continuous point center, size, and rotation.
 
-## Questions
+Discrete pixel coordinates may represent top-left (for a sub-area of a 2D image) or centers of pixels (for a line on a 2D image).
 
-What tools are available to build and link coordinate systems?
-
-Which tools are affected by coordinate systems? For instance, does drawing a rectangle on data with a given coordinate system automatically draw that rectangle on other data with the same coordinate system? How would one draw a rectangle on just a single data item from the shared coordinate system set?
+## Other Comments
 
 Andrew submits that coordinate systems may be really close (temporally) but not quite be the same. What tools exist to align and link those slightly departed coordinate systems?
