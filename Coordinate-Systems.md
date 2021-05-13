@@ -12,6 +12,8 @@ Reference frames may be common to multiple data arrays. For example, a scan may 
 
 A reference frame may contain multiple coordinate systems. For example a scan may have a spatial coordinate system measured in nanometers, a temporal coordinate system measured in seconds, and angular coordinate system measured in radians associated with the geometry of the detector.
 
+A complex reference frame, such as temporal or angular, may need another parameter (pixel time or camera length). Should the extra parameter be implicit in the data (i.e. grabbed from metadata) or explicitly stored in the reference frame?
+
 Reference frames may also be relative to another reference frame. A scan may have a sub-scan. The two will be related.
 
 Reference frames may not align with image axes, i.e. a reference frame may be rotated.
