@@ -2,6 +2,10 @@ _This page describes a feature planned for a future version._
 
 _This page is a work in progress._
 
+Defining a coordinate system for data facilitates display of useful physical information about the data and also facilitates conversion between coordinates within the coordinate system and indexes into the data.
+
+As an example, an interval graphic may be specified to be positioned at 284eV to 294eV. To convert this to an index into 1D data requires a coordinate system describing the conversion from data indexes to eV.
+
 ## Reference Frame
 
 A reference frame describes a set of coordinate systems.
@@ -10,7 +14,7 @@ Reference frames are composed of axes. The axes may be dependent (spatially rela
 
 Reference frames may be common to multiple data arrays. For example, a scan may produce multiple channels of data that shares a reference frame. Axes within different reference frames may be related also. For example, a 2D image summed in one dimension will share the other dimension with the 2D image.
 
-A reference frame may contain multiple coordinate systems. For example a scan may have a spatial coordinate system measured in nanometers, a temporal coordinate system measured in seconds, and angular coordinate system measured in radians associated with the geometry of the detector.
+A reference frame may be represented by multiple coordinate systems. For example a scan may have a spatial coordinate system measured in nanometers, a temporal coordinate system measured in seconds, and angular coordinate system measured in radians associated with the geometry of the detector.
 
 A complex reference frame, such as temporal or angular, may need another parameter (pixel time or camera length). Should the extra parameter be implicit in the data (i.e. grabbed from metadata) or explicitly stored in the reference frame?
 
@@ -20,19 +24,15 @@ Reference frames may not align with image axes, i.e. a reference frame may be ro
 
 ## Coordinate System
 
-A coordinate system is a component of a reference frame that can describe how coordinates are used. (?)
+A coordinate system is a specific reference frame describing the mapping of data indexes to the coordinate system values.
 
-A coordinate system can be calibrated, discrete or continuous, or fractional / normalized.
+A coordinate system can represent physical units, data indexes, or fractional / normalized values.
 
-Are coordinate systems separate from calibrations? Are they separate from reference frames?
+Applications may not know all coordinate systems of a reference frame ahead of time; so adding adding / removing coordinate systems to reference frames should be possible.
 
-Applications may not know required coordinate systems ahead of time; so adding adding / removing coordinate systems should be possible.
+The calibration for a particular coordinate system axis describes a mapping between a data index and a coordinate value. They are typically comprised of an offset, scale, and units and transform values according to `x' = x * scale + offset`.
 
-## Calibrations
-
-Calibrations describe a mapping between a pixel coordinate and a coordinate system. They are typically comprised of an offset, scale, and units and transform values according to `x' = x * scale + offset`.
-
-Calibrations may be used to display calibrated coordinates to users.
+Coordinate systems may be used to display calibrated coordinates to users.
 
 ## Coordinates and Metrics
 
