@@ -68,6 +68,15 @@ The computation editor is an example of a floating panel.
 - New code or bugs can be tested by writing failing test, adding feature/fixing bug, and ensuring test passes with new code.
 - Before commit, it is useful to confirm test fails with old code and succeeds with new code.
 
+## Versioning File Formats and API
+
+- Minor releases should not change file formats or deprecate API
+- Minor releases can extend API
+- Major releases can change file formats, but must seamlessly load old versions
+- Use file format transformations ([example here](https://github.com/nion-software/nionswift/blob/925b01795ab9a57d6ce41d89a03ca823e9f5b9e8/nion/swift/model/Model.py#L306-L331)) if possible to ease migration.
+- Used file formats: profile, project, data item
+- Data item format defines metadata but not storage mechanism, which can be ndata, hdf5, etc.
+
 ## TODO
 
 - Plug-in components.
