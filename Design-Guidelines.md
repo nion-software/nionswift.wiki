@@ -31,10 +31,12 @@ This gives design guidelines for the software.
 * Prefer abstract `Model` (e.g. `DisplayLayer`) over explicit classes (e.g. `DisplayItem`).
 * The `Model` technique supports easier maintenance going forward.
 
-## Use of NumPy and SciPy
+## Use of Python, NumPy, and SciPy
 
 * Nearly all computation should be relocated to `niondata`.
 * Ok to access properties of NumPy arrays, but keep computations in `niondata` if possible.
+* Avoid using Python tricks - keep code simple and translatable to other programming languages.
+* Use specific type annotations in all possible cases. Use `mypy` for type checking.
 
 ## General vs Specific
 
