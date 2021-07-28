@@ -1,15 +1,15 @@
-# Namespaces and Packages
+# Model, Updates, Changes
 
-The `nionswift` project is split into various packages and namespaces.
+The model within Swift is comprised of numerous objects such as data items, display items, and computations.
 
-The [Developer Installation](Developer-Installation) is useful to read before reading this page to get an overview of the various packages and to understand how Nion Swift is launched.
+The model objects can be read and modified at any time from the main thread, including during async methods. The model objects can also be read from secondary threads, although care must be taken to ensure the objects are in a consistent state.
 
-The `nion.utils` namespace in the [`nionutils`](https://github.com/nion-software/nionutils/) package contains utility functions and classes used by the other packages.
+In order to support undo, modifications to the model objects should be performed through undoable commands.
 
-The `nion.ui` namespace in the [`nionui`](https://github.com/nion-software/nionui/) package contains a general Pythonic user interface API.
+TODO: How does the API allow modifications?
 
-The `nion.data` namespace in the [`niondata`](https://github.com/nion-software/niondata/) package contains data processing algorithms and works in conjunctions with NumPy and Scipy.
+To support the highly dynamic nature of various UI elements and computations, changes to model objects trigger change events: property change events and item inserted/removed events. Other model objects and UI may be listeners for those change events and act accordingly.
 
-The `nion.swift.model` namespace in [`nionswift`](https://github.com/nion-software/nionswift/) package contains the non-UI portion of Nion Swift. Classes in this namespace do not utilize UI widgets or canvas items, although they may utilize a drawing context. They also do not reference anything in the `nion.swift` namespace.
+Unfortunately, this system of change events and listeners is showing its limitations and we are searching for a better system. The difficulties are with threading, consistency of state, intermediate properties and objects, and ease of implementation.
 
-The `nion.swift` namespace in [`nionswift`](https://github.com/nion-software/nionswift/) package contains the UI portion of Nion Swift. Classes in this namespace may reference anything in any other namespace.
+One possible approach is using something similar to ReactiveX. Unfortunately [ReactiveX](http://reactivex.io/) does not address the issue of dynamic lists or consistency of state and only marginally addresses threading.
