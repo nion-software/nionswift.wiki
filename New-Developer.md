@@ -36,6 +36,7 @@ This page gives background requirements and suggested steps/reading for successf
 1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide
 1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
 1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues)* while using Nion Swift
+1. Browse [discussion groups](https://github.com/nion-software/nionswift/discussions)
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`
 1. Sign the license agreement or make another arrangement with Nion for contributions
 1. Pick an issue or two in collaboration with the team
