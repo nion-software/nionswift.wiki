@@ -1,10 +1,13 @@
 ## Requirements for a New Developer
 
 - Understand how to program in Python 3.8
-- Understand object oriented programming, functional programming
+- Understand abstractions, object oriented programming, functional programming
+- Understand the differences between Python threading, asyncio, and multiprocessing.
 - Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
 - Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\))
+- Understand [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
 - Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/).
+- Understand NumPy, SciPy, and Qt if they are used for your contribution.
 
 ## Steps for a New Developer
 
@@ -19,7 +22,9 @@
 1. Read the [Functional Overview](Functional-overview)
 1. Read the [Design Guidelines](Design-guidelines)
 1. Read the [Contributing](Contributing) document
+1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
 1. Read background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface)
+1. Read the [NionSwift Instrumentation documentation](https://nionswift-instrumentation.readthedocs.io/en/latest/index.html).
 1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues)
 1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide
 1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
