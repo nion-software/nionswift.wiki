@@ -1,3 +1,7 @@
+Welcome and thanks for your interest in becoming a Nion Swift developer!
+
+This page gives background requirements and suggested steps/reading for successfully contributing to Nion Swift.
+
 ## Requirements for a New Developer
 
 - Understand how to program in Python 3.8.
