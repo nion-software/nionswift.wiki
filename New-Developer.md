@@ -2,26 +2,31 @@
 
 - Understand how to program in Python 3.8
 - Understand object oriented programming, functional programming
-- Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html)
+- Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
 - Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\))
 
 ## Steps for a New Developer
 
 *Note* Some of the Wiki pages are out of date; they're still useful to understand the background.
 
-- Understand the purpose of Nion Swift
-- Read [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html)
-- Install Nion Swift as a [Developer Installation](Developer-installation)
-- Install Nion Swift Microscope Simulator
-- Read the [Requirements](Requirements)
-- Read the [Functional Overview](Functional-overview)
-- Read the [Design Guidelines](Design-guidelines)
-- Read the [Contributing](Contributing) document
-- Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues)
-- Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide
-- Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
-- Report any [bugs or problems](https://github.com/nion-software/nionswift/issues)* with regular usage
-- *[Report Anything That Seems Difficult](https://github.com/nion-software/nionswift/issues)*
+1. *[Report Anything That Seems Difficult as You Proceed](https://github.com/nion-software/nionswift/issues)*
+1. Understand the purpose of Nion Swift
+1. Read [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html)
+1. Install Nion Swift as a [Developer Installation](Developer-installation)
+1. Install Nion Swift Microscope Simulator
+1. Read the [Requirements](Requirements)
+1. Read the [Functional Overview](Functional-overview)
+1. Read the [Design Guidelines](Design-guidelines)
+1. Read the [Contributing](Contributing) document
+1. Read background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface)
+1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues)
+1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide
+1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
+1. Report any [bugs or problems](https://github.com/nion-software/nionswift/issues)* with regular usage
+1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`
+1. Pick an issue, understand it, make PR
+1. Ask questions about issue, plan for implementation, etc.
+1. File additional issues or add explanation if not able to solve problem in existing code base
 
 ## References
 
