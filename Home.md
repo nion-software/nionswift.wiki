@@ -1,6 +1,5 @@
 # General Information
 
-* [Labels for Issues](Labels-for-issues)
 * [Requirements](Requirements)
 * [Functional Overview](Functional-overview)
 * [Design Guidelines](Design-guidelines)
