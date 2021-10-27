@@ -10,7 +10,7 @@
 
 *Note* Some of the Wiki pages are out of date; they're still useful to understand the background.
 
-1. *[Report Anything That Seems Difficult as You Proceed](https://github.com/nion-software/nionswift/issues)*
+1. Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
 1. Understand the purpose of Nion Swift
 1. Read [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html)
 1. Install Nion Swift as a [Developer Installation](Developer-installation)
