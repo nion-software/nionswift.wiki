@@ -10,8 +10,9 @@ This page gives background requirements and suggested steps/reading for successf
 - Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
 - Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
 - Understand [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
-- Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/).
+- Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/). Have a GitHub account.
 - Understand NumPy, SciPy, and Qt if they are used for your contribution.
+- Understand that Nion Swift is open source and your contributions will be licensed under the particular project's license.
 
 ## Steps for a New Developer
 
@@ -19,6 +20,9 @@ This page gives background requirements and suggested steps/reading for successf
 
 1. Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
 1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html)
+1. [Browse the Nion website](https://nion.com/) to understand Nion's electron microscope product.
+1. Meet the development team - this will often be done as an email introduction
+1. Take a virtual tour of the Nion office (not yet available!)
 1. Install Nion Swift as a [Developer Installation](Developer-installation)
 1. Install Nion Swift Microscope Simulator
 1. Read the [Requirements](Requirements)
@@ -33,9 +37,12 @@ This page gives background requirements and suggested steps/reading for successf
 1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
 1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues)* while using Nion Swift
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`
-1. Pick an issue, understand it, make PR
+1. Sign the license agreement or make another arrangement with Nion for contributions
+1. Pick an issue or two in collaboration with the team
 1. Ask questions about issue, plan for implementation, etc.
 1. File additional issues or add explanation if not able to solve problem in existing code base
+1. Attempt to fix the issue and submit a PR
+1. Listen to feedback and revise until PR is accepted or postponed
 
 ## References
 
