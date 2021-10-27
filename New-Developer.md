@@ -27,7 +27,7 @@
 1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues)
 1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide
 1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
-1. Report any [bugs or problems](https://github.com/nion-software/nionswift/issues)* with regular usage
+1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues)* while using Nion Swift
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`
 1. Pick an issue, understand it, make PR
 1. Ask questions about issue, plan for implementation, etc.
