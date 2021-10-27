@@ -21,7 +21,7 @@ This page gives background requirements and suggested steps/reading for successf
 1. Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
 1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html)
 1. [Browse the Nion website](https://nion.com/) to understand Nion's electron microscope product.
-1. Meet the development team - this will often be done as an email introduction
+1. Meet the development team - this will often be done as an email introduction, trade contact information (email, chat, zoom, optionally phone).
 1. Take a virtual tour of the Nion office (not yet available!)
 1. Install Nion Swift as a [Developer Installation](Developer-installation)
 1. Install Nion Swift Microscope Simulator
