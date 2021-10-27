@@ -130,3 +130,35 @@ conda install -c nion nionswift-tool
 
 - Activate your Python environment with Swift installed
 - `nionswift` from command line
+
+### Updating from Git
+
+```
+pushd nionutils
+git pull origin master
+popd
+pushd niondata
+git pull origin master
+popd
+pushd nionui
+git pull origin master
+popd
+pushd nionswift
+git pull origin master
+popd
+pushd nionswift-io
+git pull origin master
+popd
+pushd nionswift-instrumentation-kit
+git pull origin master
+popd
+pushd nionswift-video-capture
+git pull origin master
+popd
+pushd nionswift-eels-analysis
+git pull origin master
+popd
+pushd nionswift-experimental
+git pull origin master
+popd
+```
