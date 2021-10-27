@@ -1,10 +1,10 @@
 ## Requirements for a New Developer
 
-- Understand how to program in Python 3.8
-- Understand abstractions, object oriented programming, functional programming
-- Understand the differences between Python threading, asyncio, and multiprocessing.
+- Understand how to program in Python 3.8.
+- Understand abstractions, object oriented programming, functional programming.
+- Understand the differences between Python [threading](https://docs.python.org/3/library/threading.html), [asyncio](https://docs.python.org/3/library/asyncio.html), and [multiprocessing](https://docs.python.org/3/library/multiprocessing.html).
 - Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
-- Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\))
+- Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
 - Understand [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
 - Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/).
 - Understand NumPy, SciPy, and Qt if they are used for your contribution.
