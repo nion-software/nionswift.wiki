@@ -4,6 +4,7 @@
 - Understand object oriented programming, functional programming
 - Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
 - Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\))
+- Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/).
 
 ## Steps for a New Developer
 
