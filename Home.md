@@ -12,7 +12,9 @@
 * [Contributing](Contributing)
 * [Developer Installation](Developer-installation)
 
-# Code Information (sometimes out of date)
+# Code Information
+
+Note: Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information.
 
 * [Architecture](Architecture)
 * [Coordinate Systems](Coordinate-systems)
