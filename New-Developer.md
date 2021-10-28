@@ -20,7 +20,7 @@ This page gives background requirements and suggested steps/reading for successf
 
 ### General Note
 
-- Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps. Feedback is important.
+Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps. Feedback is important.
 
 ### Introductions
 
