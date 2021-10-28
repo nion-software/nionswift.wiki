@@ -1,3 +1,10 @@
+# Developer Information
+
+* [Python Primer](Python-primer)
+* [New Developer Step-by-step](New-Developer)
+* [Contributing](Contributing)
+* [Developer Installation](Developer-installation)
+
 # General Information
 
 * [Requirements](Requirements)
@@ -5,12 +12,6 @@
 * [Design Guidelines](Design-guidelines)
 * [Technology Areas](Technology)
 * [Release Checklist](Release-Checklist)
-
-# Developer Information
-
-* [Python Primer](Python-primer)
-* [Contributing](Contributing)
-* [Developer Installation](Developer-installation)
 
 # Code Information
 
