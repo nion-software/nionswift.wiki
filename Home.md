@@ -1,8 +1,8 @@
 # Developer Information
 
 * [Python Primer](Python-primer)
-* [New Developer Step-by-step](New-Developer)
 * [Contributing](Contributing)
+* [New Core Developer Step-by-step](New-Developer)
 * [Developer Installation](Developer-installation)
 
 # General Information
