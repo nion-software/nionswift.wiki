@@ -34,7 +34,7 @@ This page gives background requirements and suggested steps/reading for successf
 1. Report [incorrect documentation](https://github.com/nion-software/nionswift/issues), [inconsistencies](https://github.com/nion-software/nionswift/issues) in User's Guide, [problems](https://github.com/nion-software/nionswift/issues) with installation, and [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues) while using Nion Swift.
 1. Browse [discussion groups](https://github.com/nion-software/nionswift/discussions).
 1. Browse the [mailing list](https://app.element.io/#/room/#nionswift:matrix.org). Consider joining.
-1. Browser the [chat room](https://app.element.io/#/room/#nionswift:matrix.org). Consider participating.
+1. Browse the [chat room](https://app.element.io/#/room/#nionswift:matrix.org). Consider participating.
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
 1. Sign the license agreement or make another arrangement with Nion for contributions.
 1. Install private keys or credentials if working on private repositories.
