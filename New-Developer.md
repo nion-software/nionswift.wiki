@@ -4,16 +4,17 @@ This page gives background requirements and suggested steps/reading for successf
 
 ## Requirements for a New Developer
 
-- Understand how to program in Python 3.8.
+- Know how to program in Python 3.8.
+- Have a college degree in computer science or similar major.
 - Understand abstractions, object oriented programming, functional programming.
 - Understand the differences between Python [threading](https://docs.python.org/3/library/threading.html), [asyncio](https://docs.python.org/3/library/asyncio.html), and [multiprocessing](https://docs.python.org/3/library/multiprocessing.html).
 - Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
 - Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
 - Understand [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
-- Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/). Have a GitHub account.
-- Understand the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
-- Understand NumPy, SciPy, and Qt if they are used for your contribution.
-- Understand that Nion Swift is open source and your contributions will be licensed under the particular project's license.
+- Use GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/). Have a GitHub account.
+- Know the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
+- Be familiar with NumPy, SciPy, and Qt if they are used for your contribution.
+- Know that Nion Swift is open source and your contributions will be licensed under the particular project's license.
 
 ## Steps for a New Developer
 
@@ -46,6 +47,14 @@ This page gives background requirements and suggested steps/reading for successf
 1. Listen to feedback and revise until PR is accepted or postponed.
 1. File additional issues or add explanation if not able to solve problem in existing code base.
 1. Weekly checkin to review work and plan next steps.
+
+## Recently Closed Issues and Features
+
+- [Deselecting multiple display panels fails if clicking on primary ](https://github.com/nion-software/nionswift/issues/741)
+- [Wedge mask draws incorrectly when offset is not at center](https://github.com/nion-software/nionswift/issues/688)
+- [Dragging a channel graphic outside of the data region breaks the line plot display](https://github.com/nion-software/nionswift/issues/644)
+- [Copying line plot on large image takes much longer than expected](https://github.com/nion-software/nionswift/issues/642)
+- [Dragging spot graphic moves in wrong direction for symmetric spot](https://github.com/nion-software/nionswift/issues/545)
 
 ## References
 
