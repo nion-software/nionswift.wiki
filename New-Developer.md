@@ -28,17 +28,14 @@ This page gives background requirements and suggested steps/reading for successf
 1. Install Nion Swift Microscope Simulator.
 1. Install private keys or credentials if working on private repositories.
 1. Watch the Nion Swift introductory video (not done yet!).
-1. Read the [Requirements](Requirements).
-1. Read the [Functional Overview](Functional-overview).
-1. Read the [Design Guidelines](Design-guidelines).
-1. Read the [Contributing](Contributing) document.
+1. Read the [Requirements](Requirements), [Functional Overview](Functional-overview), [Design Guidelines](Design-guidelines), and [Contributing](Contributing) documents.
 1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
 1. Read background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface).
 1. Read the [NionSwift Instrumentation documentation](https://nionswift-instrumentation.readthedocs.io/en/latest/index.html).
 1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues).
-1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide.
-1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation.
-1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues)* while using Nion Swift.
+1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues) in User's Guide.
+1. Report any [problems](https://github.com/nion-software/nionswift/issues) with installation.
+1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues) while using Nion Swift.
 1. Browse [discussion groups](https://github.com/nion-software/nionswift/discussions).
 1. Browse the [mailing list](https://app.element.io/#/room/#nionswift:matrix.org). Consider joining.
 1. Browser the [chat room](https://app.element.io/#/room/#nionswift:matrix.org). Consider participating.
