@@ -19,32 +19,40 @@ This page gives background requirements and suggested steps/reading for successf
 *Note* Some of the Wiki pages are out of date; they're still useful to understand the background.
 
 1. Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
-1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html)
-1. [Browse the Nion website](https://nion.com/) to understand Nion's electron microscope product.
-1. Meet the development team - this will often be done as an email introduction, trade contact information (email, chat, zoom, optionally phone).
-1. Take a virtual tour of the Nion office (not yet available!)
-1. Install Nion Swift as a [Developer Installation](Developer-installation)
-1. Install Nion Swift Microscope Simulator
-1. Read the [Requirements](Requirements)
-1. Read the [Functional Overview](Functional-overview)
-1. Read the [Design Guidelines](Design-guidelines)
-1. Read the [Contributing](Contributing) document
+1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html).
+1. Browse the [Nion website](https://nion.com/) to understand Nion's electron microscope product.
+1. Meet the development team via email or zoom, trade contact information (email, chat, zoom, optionally phone).
+1. Review expectations and state of the product with your mentor or manager.
+1. Take a virtual tour of the Nion office (not yet available!).
+1. Install Nion Swift as a [Developer Installation](Developer-installation).
+1. Install Nion Swift Microscope Simulator.
+1. Install private keys or credentials if working on private repositories.
+1. Watch the Nion Swift introductory video (not done yet!).
+1. Read the [Requirements](Requirements).
+1. Read the [Functional Overview](Functional-overview).
+1. Read the [Design Guidelines](Design-guidelines).
+1. Read the [Contributing](Contributing) document.
 1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
-1. Read background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface)
+1. Read background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface).
 1. Read the [NionSwift Instrumentation documentation](https://nionswift-instrumentation.readthedocs.io/en/latest/index.html).
-1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues)
-1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide
-1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation
-1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues)* while using Nion Swift
-1. Browse [discussion groups](https://github.com/nion-software/nionswift/discussions)
-1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`
-1. Sign the license agreement or make another arrangement with Nion for contributions
-1. Pick an issue or two in collaboration with the team
+1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues).
+1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues)* in User's Guide.
+1. Report any [problems](https://github.com/nion-software/nionswift/issues)* with installation.
+1. Report any [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues)* while using Nion Swift.
+1. Browse [discussion groups](https://github.com/nion-software/nionswift/discussions).
+1. Browse the [mailing list](https://app.element.io/#/room/#nionswift:matrix.org). Consider joining.
+1. Browser the [chat room](https://app.element.io/#/room/#nionswift:matrix.org). Consider participating.
+1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
+1. Sign the license agreement or make another arrangement with Nion for contributions.
+1. Pick an issue or two in collaboration with the team.
 1. Ask questions about issue, plan for implementation, etc.
-1. File additional issues or add explanation if not able to solve problem in existing code base
-1. Attempt to fix the issue and submit a PR
-1. Listen to feedback and revise until PR is accepted or postponed
+1. Write a test demonstrating the bug or testing the new feature.
+1. Attempt to fix the issue and submit a PR. Submitting a PR will run integration tests and type checking also.
+1. Listen to feedback and revise until PR is accepted or postponed.
+1. File additional issues or add explanation if not able to solve problem in existing code base.
+1. Weekly checkin to review work and plan next steps.
 
 ## References
 
 - [Starter Issue List (Private)](https://github.com/orgs/nion-software/projects/22/views/1)
+- [Ultimate Guide to Onboarding New Developers](https://codesubmit.io/blog/guide-to-onboarding-developers/)
