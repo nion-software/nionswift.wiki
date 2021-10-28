@@ -55,7 +55,7 @@ Some of the Wiki pages are out of date; they're still useful to understand the b
     * [Processing](Processing)
     * [Programming Interface](Programming-Interface)
 1. Read the [NionSwift Instrumentation documentation](https://nionswift-instrumentation.readthedocs.io/en/latest/index.html).
-1. Report:
+1. Feedback is important! File issues for:
     * [incorrect documentation](https://github.com/nion-software/nionswift/issues)
     * [inconsistencies](https://github.com/nion-software/nionswift/issues) in User's Guide
     * [problems](https://github.com/nion-software/nionswift/issues) with installation
