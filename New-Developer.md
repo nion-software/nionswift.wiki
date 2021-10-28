@@ -38,10 +38,10 @@ This page gives background requirements and suggested steps/reading for successf
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
 1. Sign the license agreement or make another arrangement with Nion for contributions.
 1. Install private keys or credentials if working on private repositories.
-1. Pick an issue or two in collaboration with the team.
+1. Pick an issue or two in collaboration with your mentor or manager.
 1. Ask questions about issue, plan for implementation, etc.
 1. Write a test demonstrating the bug or testing the new feature.
-1. Attempt to fix the issue and submit a PR. Submitting a PR will run integration tests and type checking also.
+1. Attempt to fix the issue and submit a PR. Submitting a PR will also run integration tests and type checking also.
 1. Listen to feedback and revise until PR is accepted or postponed.
 1. File additional issues or add explanation if not able to solve problem in existing code base.
 1. Weekly checkin to review work and plan next steps.
