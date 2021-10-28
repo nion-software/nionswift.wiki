@@ -40,6 +40,7 @@ This page gives background requirements and suggested steps/reading for successf
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
 1. Sign the license agreement or make another arrangement with Nion for contributions.
 1. Install private keys or credentials if working on private repositories.
+1. Browse [open bugs](https://github.com/nion-software/nionswift/issues?q=is%3Aissue+is%3Aopen+label%3A%22type+-+bug%22), [feature requests](https://github.com/nion-software/nionswift/issues?q=is%3Aissue+is%3Aopen+label%3A%22type+-+enhancement%22), and [project boards](https://github.com/nion-software/nionswift/projects).
 1. Pick an issue or two in collaboration with your mentor or manager.
 1. Ask questions about issue, plan for implementation, etc.
 1. Write a test demonstrating the bug or testing the new feature.
