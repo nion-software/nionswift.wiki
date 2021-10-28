@@ -29,7 +29,7 @@ This page gives background requirements and suggested steps/reading for successf
 1. Watch the Nion Swift introductory video (not done yet!).
 1. Read the [Requirements](Requirements), [Functional Overview](Functional-overview), [Design Guidelines](Design-guidelines), and [Contributing](Contributing) documents.
 1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
-1. Read background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface).
+1. Read the Nion Swift background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface).
 1. Read the [NionSwift Instrumentation documentation](https://nionswift-instrumentation.readthedocs.io/en/latest/index.html).
 1. Report any [incorrect documentation](https://github.com/nion-software/nionswift/issues).
 1. Report any [inconsistencies](https://github.com/nion-software/nionswift/issues) in User's Guide.
