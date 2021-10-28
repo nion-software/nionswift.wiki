@@ -4,7 +4,7 @@ This page gives background requirements and suggested steps/reading for successf
 
 If your background is in scientific applications and not in computer science, you will find the [Contributing](Contributing) page more helpful.
 
-## Requirements for a New Developer
+## Requirements for a Core Python Developer
 
 - A degree in Computer Science or similar major.
 - Expertise in Python 3.8.
