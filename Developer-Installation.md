@@ -133,7 +133,11 @@ conda install -c nion nionswift-tool
 
 ### Running Type Checks
 
+Most type checks are run in *strict* mode.
+
 In each project, refer to the `.github/workflows/python-package.yml` for specific commands to run type checking.
+
+This [script / gist](https://gist.github.com/cmeyer/2b774bbf37f4efdb0fc4f10683353fb7) may serve as a useful template for running mass type checks from the command line.
 
 ### Running Tests
 
@@ -151,6 +155,8 @@ nionswift-io (DM) | Module name | dm3parser_test.TestDM3ImportExportClass
 nionswift-instrumentation-kit | Custom | discover -s nion/instrumentation/test -p "*_test.py" 
 eels-analysis (lib) | Custom | discover nionswift-eels-analysis/nion -v -p '*_test.py'
 eels-analysis (UI) | Custom | discover nionswift-eels-analysis/nionswift_plugin -v -p '*_test.py'
+
+You can also [write a script](https://gist.github.com/cmeyer/cc71f72732c29a40880047cb682ec54d) to run all tests at once. You can run scripts like this from PyCharm by creating a new Run/Debug Configuration as a Python configuration. Choose your interpreter and point the script to your test script.
 
 ### Updating from Git
 
