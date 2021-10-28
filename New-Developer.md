@@ -25,7 +25,7 @@ This page gives background requirements and suggested steps/reading for successf
 1. Review expectations and state of the product with your mentor or manager.
 1. Take a virtual tour of the Nion office (not yet available!).
 1. Install Nion Swift as a [Developer Installation](Developer-installation).
-1. Install Nion Swift [electron microscope simulator](https://github.com/nion-software/nionswift-usim).
+1. Install Nion Swift [STEM (scanning transmission electron microscope) simulator](https://github.com/nion-software/nionswift-usim) and try it out.
 1. Watch the Nion Swift introductory video (not done yet!).
 1. Read the [Requirements](Requirements), [Functional Overview](Functional-overview), [Design Guidelines](Design-guidelines), and [Contributing](Contributing) documents.
 1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
