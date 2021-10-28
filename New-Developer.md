@@ -11,6 +11,7 @@ This page gives background requirements and suggested steps/reading for successf
 - Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
 - Understand [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
 - Understand GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/). Have a GitHub account.
+- Understand the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
 - Understand NumPy, SciPy, and Qt if they are used for your contribution.
 - Understand that Nion Swift is open source and your contributions will be licensed under the particular project's license.
 
