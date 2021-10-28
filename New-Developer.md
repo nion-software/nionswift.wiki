@@ -4,43 +4,59 @@ This page gives background requirements and suggested steps/reading for successf
 
 ## Requirements for a New Developer
 
-- Know how to program in Python 3.8.
-- Have a college degree in computer science or similar major.
-- Understand abstractions, object oriented programming, functional programming.
-- Understand the differences between Python [threading](https://docs.python.org/3/library/threading.html), [asyncio](https://docs.python.org/3/library/asyncio.html), and [multiprocessing](https://docs.python.org/3/library/multiprocessing.html).
-- Understand [Python typing, including generics](https://docs.python.org/3/library/typing.html) and use of [mypy type checker](http://mypy-lang.org/).
-- Understand [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
-- Understand [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
-- Use GitHub issues and the [Git fork workflow, branches, and PR's](https://guides.github.com/activities/forking/). Have a GitHub account.
-- Know the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
-- Be familiar with NumPy, SciPy, and Qt if they are used for your contribution.
-- Know that Nion Swift is open source and your contributions will be licensed under the particular project's license.
+- Expertise in Python 3.8.
+- A degree in Computer Science or similar major.
+- An understanding of abstractions, object oriented programming, functional programming.
+- Knowledge of the differences between Python [threading](https://docs.python.org/3/library/threading.html), [asyncio](https://docs.python.org/3/library/asyncio.html), and [multiprocessing](https://docs.python.org/3/library/multiprocessing.html).
+- Experience with [Python typing](https://docs.python.org/3/library/typing.html) (include generics) and use of [mypy type checker](http://mypy-lang.org/).
+- Knowledge of [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
+- Knowledge of [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
+- Experience with GitHub issues and standard [Git workflows](https://guides.github.com/activities/forking/). Have a GitHub account.
+- A familiarity with the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
+- Experience with NumPy, SciPy, and Qt if they are used for your contribution.
+- Willingness to work on open source. Your contributions will be licensed under the particular project's license (GPL, Apache).
 
 ## Steps for a New Developer
 
-*Note* Some of the Wiki pages are out of date; they're still useful to understand the background.
+### General Notes
 
-1. Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
+- Some of the Wiki pages are out of date; they're still useful to understand the background.
+- Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
+
+### Introductions
+
 1. Browse the [Nion website](https://nion.com/) to understand Nion's electron microscope product.
 1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html).
 1. Meet the development team via email or zoom, trade contact information (email, chat, zoom, optionally phone).
-1. Review expectations and state of the product with your mentor or manager.
 1. Take a virtual tour of the Nion office (not yet available!).
+1. Review expectations and state of the product with your mentor or manager.
+
+### Development Environment
+
 1. Install Nion Swift as a [Developer Installation](Developer-installation).
 1. Install Nion Swift [STEM (scanning transmission electron microscope) simulator](https://github.com/nion-software/nionswift-usim) and try it out.
-1. Watch the Nion Swift introductory video (not done yet!).
+1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
+
+### Programming Background Material
+
+<!-- 1. Watch the Nion Swift introductory video (not done yet!). -->
 1. Read the [Requirements](Requirements), [Functional Overview](Functional-overview), [Design Guidelines](Design-guidelines), and [Contributing](Contributing) documents.
 1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
 1. Read the Nion Swift background material for [Architecture](Architecture), [Coordinate Systems](Coordinate-systems), [Data Acquisition](Data-Acquisition), [Data Items](Data-Items), [Data Storage](Data-Storage), [Data Structures](Data-Structures), [Line Plot Displays](Line-Plot-Display), [Processing](Processing), [Programming Interface](Programming-Interface).
 1. Read the [NionSwift Instrumentation documentation](https://nionswift-instrumentation.readthedocs.io/en/latest/index.html).
 1. Report [incorrect documentation](https://github.com/nion-software/nionswift/issues), [inconsistencies](https://github.com/nion-software/nionswift/issues) in User's Guide, [problems](https://github.com/nion-software/nionswift/issues) with installation, and [bugs or problems or difficulties](https://github.com/nion-software/nionswift/issues) while using Nion Swift.
+
+### Community Resources
+
+1. Browse [open bugs](https://github.com/nion-software/nionswift/issues?q=is%3Aissue+is%3Aopen+label%3A%22type+-+bug%22), [feature requests](https://github.com/nion-software/nionswift/issues?q=is%3Aissue+is%3Aopen+label%3A%22type+-+enhancement%22), and [project boards](https://github.com/nion-software/nionswift/projects).
 1. Browse [discussion groups](https://github.com/nion-software/nionswift/discussions).
 1. Browse the [mailing list](https://app.element.io/#/room/#nionswift:matrix.org). Consider joining.
 1. Browse the [chat room](https://app.element.io/#/room/#nionswift:matrix.org). Consider participating.
-1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
+
+### Actual Development
+
 1. Sign the license agreement or make another arrangement with Nion for contributions.
 1. Install private keys or credentials if working on private repositories.
-1. Browse [open bugs](https://github.com/nion-software/nionswift/issues?q=is%3Aissue+is%3Aopen+label%3A%22type+-+bug%22), [feature requests](https://github.com/nion-software/nionswift/issues?q=is%3Aissue+is%3Aopen+label%3A%22type+-+enhancement%22), and [project boards](https://github.com/nion-software/nionswift/projects).
 1. Pick an issue or two in collaboration with your mentor or manager.
 1. Ask questions about issue, plan for implementation, etc.
 1. Write a test demonstrating the bug or testing the new feature.
