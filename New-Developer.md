@@ -18,15 +18,14 @@ This page gives background requirements and suggested steps/reading for successf
 
 ## Steps for a New Developer
 
-### General Notes
+### General Note
 
-- Some of the Wiki pages are out of date; they're still useful to understand the background.
-- Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
+- Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps. Feedback is important.
 
 ### Introductions
 
 1. Browse the [Nion website](https://nion.com/) to understand Nion's electron microscope product.
-1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html).
+1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html) (incomplete, but useful).
 1. Meet the development team via email or zoom, trade contact information (email, chat, zoom, optionally phone).
 1. Take a virtual tour of the Nion office (not yet available!).
 1. Review expectations and state of the product with your mentor or manager.
@@ -38,6 +37,8 @@ This page gives background requirements and suggested steps/reading for successf
 1. Run the integration tests for `nionutils`, `nionui`, `niondata`, `nionswift`, `nionswift-io`.
 
 ### Programming Background Material
+
+Some of the Wiki pages are out of date; they're still useful to understand the background.
 
 <!-- 1. Watch the Nion Swift introductory video (not done yet!). -->
 1. Read the [Requirements](Requirements), [Functional Overview](Functional-overview), [Design Guidelines](Design-guidelines), and [Contributing](Contributing) documents.
