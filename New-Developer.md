@@ -19,8 +19,8 @@ This page gives background requirements and suggested steps/reading for successf
 *Note* Some of the Wiki pages are out of date; they're still useful to understand the background.
 
 1. Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps.
-1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html).
 1. Browse the [Nion website](https://nion.com/) to understand Nion's electron microscope product.
+1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html).
 1. Meet the development team via email or zoom, trade contact information (email, chat, zoom, optionally phone).
 1. Review expectations and state of the product with your mentor or manager.
 1. Take a virtual tour of the Nion office (not yet available!).
