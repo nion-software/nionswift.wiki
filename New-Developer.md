@@ -33,7 +33,7 @@ Please [file issues](https://github.com/nion-software/nionswift/issues) for inco
 ### Development Environment
 
 1. Install Nion Swift as a [Developer Installation](Developer-installation).
-1. Install Nion Swift [STEM (scanning transmission electron microscope) simulator](https://github.com/nion-software/nionswift-usim) from source and try it out.
+1. [Install](https://github.com/nion-software/nionswift/wiki/Developer-Installation#installing-the-microscope-simulator) Nion Swift [STEM simulator (Scanning Transmission Electron Microscope)](https://github.com/nion-software/nionswift-usim) from source and try it out.
 1. [Run the typing verifications](https://github.com/nion-software/nionswift/wiki/Developer-Installation#running-type-checks).
 1. [Run the integration tests](https://github.com/nion-software/nionswift/wiki/Developer-Installation#running-tests).
 
