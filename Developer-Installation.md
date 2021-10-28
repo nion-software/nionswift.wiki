@@ -131,6 +131,27 @@ conda install -c nion nionswift-tool
 - Activate your Python environment with Swift installed
 - `nionswift` from command line
 
+### Running Type Checks
+
+In each project, refer to the `.github/workflows/python-package.yml` for specific commands to run type checking.
+
+### Running Tests
+
+In each project, refer to the `.github/workflows/python-package.yml` for specific commands to run the tests.
+
+Generally, you can add a new Run/Debug Configuration with the Python Tests > Unittests type. Select your preferred Python interpreter. Select Custom. Then add additional arguments according to the specific module you are testing.
+
+Module | Target | Additional Arguments for Test
+------ | ------ | -----------------------------
+nionswift | Custom | discover -s nionswift/nion/swift/test -p "*_test.py"
+nionutils | Custom | discover -s nionutils/nion/utils/test -p "*_test.py"
+niondata | Custom | discover -s niondata/nion/data/test -p "*_test.py"
+nionui | Custom | discover -s nionui/nion/ui/test -p "*_test.py"
+nionswift-io (DM) | Module name | dm3parser_test.TestDM3ImportExportClass
+nionswift-instrumentation-kit | Custom | discover -s nion/instrumentation/test -p "*_test.py" 
+eels-analysis (lib) | Custom | discover nionswift-eels-analysis/nion -v -p '*_test.py'
+eels-analysis (UI) | Custom | discover nionswift-eels-analysis/nionswift_plugin -v -p '*_test.py'
+
 ### Updating from Git
 
 ```
@@ -159,6 +180,20 @@ pushd nionswift-eels-analysis
 git pull origin master
 popd
 pushd nionswift-experimental
+git pull origin master
+popd
+```
+
+### Installing the Microscope Simulator
+
+```
+git clone https://github.com/nion-software/nionswift-usim.git
+
+pushd nionswift-usim
+python setup.py develop --no-deps
+popd
+
+pushd nionswift-usim
 git pull origin master
 popd
 ```
