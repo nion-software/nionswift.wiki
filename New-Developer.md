@@ -13,6 +13,7 @@ This page gives background requirements and suggested steps/reading for successf
 - Knowledge of [Python protocols](https://www.python.org/dev/peps/pep-0544/), which were introduced in Python 3.8.
 - Experience with GitHub issues and standard [Git workflows](https://guides.github.com/activities/forking/). Have a GitHub account.
 - A familiarity with the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
+- Ability to work in cross platform environments: Windows, macOS, Linux.
 - Experience with NumPy, SciPy, and Qt if they are used for your contribution.
 - Willingness to work on open source. Your contributions will be licensed under the particular project's license (GPL, Apache).
 
