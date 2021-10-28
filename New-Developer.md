@@ -1,6 +1,8 @@
-Welcome and thanks for your interest in becoming a Nion Swift developer!
+Welcome and thanks for your interest in becoming a Nion Swift core Python developer!
 
-This page gives background requirements and suggested steps/reading for successfully contributing to Nion Swift.
+This page gives background requirements and suggested steps/reading for successfully contributing to Nion Swift as a core Python programmer.
+
+If your background is in scientific applications and not in computer science, you will find the [Contributing](Contributing) page more helpful.
 
 ## Requirements for a New Developer
 
