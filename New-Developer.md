@@ -6,6 +6,16 @@ If your background is in scientific application programming and not in computer 
 
 ## Requirements for a Core Python Developer
 
+### Entry Level
+
+- A degree in Computer Science or similar major, completed or in progress.
+- Know basics of Python programming.
+- Be excited about programming!
+- Experience with GitHub issues and standard [Git workflows](https://guides.github.com/activities/forking/). Have a GitHub account.
+- Willingness to work on open source. Your contributions will be licensed under the particular project's license (GPL, Apache).
+
+### Expert Level
+
 - A degree in Computer Science or similar major.
 - Expertise in Python 3.8.
 - An understanding of abstractions, object oriented programming, functional programming.
@@ -35,12 +45,16 @@ Please [file issues](https://github.com/nion-software/nionswift/issues) for inco
 
 ### Development Environment
 
+You'll need to install your favorite development environment. We use PyCharm, Visual Studio, and Spyder.
+
 1. Install Nion Swift as a [Developer Installation](Developer-installation).
 1. [Install](https://github.com/nion-software/nionswift/wiki/Developer-Installation#installing-the-microscope-simulator) Nion Swift [STEM simulator (Scanning Transmission Electron Microscope)](https://github.com/nion-software/nionswift-usim) from source and try it out.
-1. [Run the typing verifications](https://github.com/nion-software/nionswift/wiki/Developer-Installation#running-type-checks).
 1. [Run the integration tests](https://github.com/nion-software/nionswift/wiki/Developer-Installation#running-tests).
+1. **Advanced** [Run the typing verifications](https://github.com/nion-software/nionswift/wiki/Developer-Installation#running-type-checks).
 
 ### Programming Background Material
+
+If you're doing more advanced work, you'll need to understand the architecture of Nion Swift. If you're entry level or intern, we'll help you out!
 
 Some of the Wiki pages are out of date; they're still useful to understand the background.
 
@@ -72,6 +86,8 @@ Some of the Wiki pages are out of date; they're still useful to understand the b
 1. Browse the [chat room](https://app.element.io/#/room/#nionswift:matrix.org). Consider participating.
 
 ### Actual Development
+
+We strongly recommend test driven development. Here is how we use it: write a test to demonstrate a bug; fix bug; ensure test passes with fix and fails without fix. For new features, write tests to test new feature after it has been added.
 
 1. Sign the license agreement or make another arrangement with Nion for contributions.
 1. Install private keys or credentials if working on private repositories.
