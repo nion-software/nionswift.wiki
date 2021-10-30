@@ -8,7 +8,7 @@ If your background is in scientific application programming and not in computer 
 
 ### Entry Level
 
-- A degree in Computer Science or similar major, completed or in progress.
+- A degree in Computer Science, similar major, or similar experience, completed or in progress.
 - Know basics of Python programming.
 - Be excited about programming!
 - Experience with GitHub issues and standard [Git workflows](https://guides.github.com/activities/forking/). Have a GitHub account.
