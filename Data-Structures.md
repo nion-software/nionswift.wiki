@@ -22,6 +22,7 @@ Data structure/algorithm/agent/computation/application object:
 - Version compatibility checking
 - Format migration 
 - Progress
+- Intermediate result cacheing
 
 In addition, the object will present a UI:
 
