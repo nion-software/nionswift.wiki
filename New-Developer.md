@@ -61,6 +61,7 @@ Some of the Wiki pages are out of date; they're still useful to understand the b
 <!-- 1. Watch the Nion Swift introductory video (not done yet!). -->
 1. Read the [Requirements](Requirements), [Functional Overview](Functional-overview), [Design Guidelines](Design-guidelines), and [Contributing](Contributing) documents.
 1. Read the [NionUI documentation](https://nionui.readthedocs.io/en/latest/index.html), a UI framework based roughly on a Qt backend.
+1. Read the [Debugging](Debugging) page for useful tips on debugging and development.
 1. Read the Nion Swift background material on the Wiki
     * [Architecture](Architecture)
     * [Coordinate Systems](Coordinate-systems)
