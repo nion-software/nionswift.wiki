@@ -2,6 +2,7 @@
 
 * [Python Primer](Python-primer)
 * [Contributing](Contributing)
+* [Debugging](Debugging)
 * [New Core Developer Step-by-step](New-Developer)
 * [Developer Installation](Developer-installation)
 
