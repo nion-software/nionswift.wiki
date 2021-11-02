@@ -85,3 +85,28 @@ If you are submitting a pull request, you can expect the following.
 - Add tests for your code. Tests for a bug fix should fail without your code and succeed with your code. Tests for features should cover basic behavior and highlight how the code is expected to work. We generally write tests when things fail; but including some initial tests is also useful.
 - Update the user guide if your change affects user interface that is already explained in the user guide.
 - Follow the stylistic conventions you find in the existing code. Use spaces, not tabs. Use Unix line endings (LF).
+
+## Coding Style
+
+[Good code](http://engineering.intenthq.com/2015/03/what-is-good-code-a-scientific-definition/) is written so that is readable, understandable, covered by automated tests, not over complicated and does well what is intended to do.
+
+- Follow the coding style of the existing code as much as possible
+- Write comments to explain why, not how (let the code do that).
+- Avoid reformatting code just for the sake of reformatting; it makes review and diff difficult.
+- Review changes carefully before committing.
+- Write good commit messages.
+- Always commit with Unix-style line endings.
+- Avoid using abbreviations for variables or function names.
+- Try to write functions and methods with zero side effects.
+- Integration tests are useful to verify behavior, but also to notice changes in behavior.
+- Write tests by exception, i.e. add test when something fails unexpectedly.
+- Make instance variables private when possible.
+- Avoid using global variables.
+- Use double quotes and `gettext` or `_` for UI strings.
+- Use get/set properties when there are few side effects of setting property.
+- Name methods with an action, not a noun; name properties with a noun.
+- Write close methods to minimize errors:
+  - When an object is closed, null it out so it isn’t accidentally re-used.
+  - Write tests to make sure anything using an object with a close method calls close.
+  - Close methods should set all variables to None for garbage collection.
+  - Canvas items will be closed if their parent is closed.
