@@ -62,9 +62,26 @@ Documentation should be written in standard English with proper spelling and pun
 
 As a quick stand-in for Nion Swift specific styles, the Blender [style guide](https://docs.blender.org/manual/en/latest/about/contribute/guides/writing_guide.html) and [markup guide](https://docs.blender.org/manual/en/latest/about/contribute/guides/markup_guide.html) are useful starting points.
 
-TODO: Image styles. Mac preferred. Describe scaling requirements.
+## Configuring the Documentation Build
 
-TODO: Header styles. What are the valid header levels?
+Nion Swift uses [Sphinx](https://www.sphinx-doc.org/en/master/), a Python documentation generator, to produce documentation. The basic idea is that you will write documentation using Markdown syntax in text files and generate HTML files from the Markdown files. Nion Swift already is configured to automatically publish the resulting HTML files on the [Nion Swift documentation site](https://nionswift.readthedocs.io/en/latest/index.html), hosted by [readthedocs.org](https://readthedocs.org/).
 
-TODO: How to denote menu items and key accelerators? Use Control/Command for Win-Linux/macOS.
+To configure the documentation build, you will first need to [create a GitHub account](https://github.com/).
 
+Next you will need to [download the GitHub Desktop application](https://desktop.github.com/), launch it, and sign into your GitHub account. We suggest reading the documentation for GitHub Desktop. Git and GitHub are complex tools, so expect a learning curve.
+
+Next, you will "Clone a Repository from the Internet...". Any easy way to do this is to visit the [Nion Swift GitHub page](https://github.com/nion-software/nionswift) and click on the green **Code** button and select "Open with GitHub Desktop". This will return you to GitHub desktop where you can specify a directory into which the project will be placed.
+
+At this point, you have a copy of Nion Swift on your local machine. The basic workflow now is to modify the documentation files, render them to HTML on your local machine, and then do a "pull request" to the main project on GitHub when you are ready to submit your changes. A "pull request" is a request for the Nion Swift maintainers to review your documentation, give feedback, and ultimately merge your changes into the main project.
+
+Next, you will have to install a new copy of Python 3.9 on your machine. Your machine may already contain a version of Python; however, we recommend installing a new copy using the [Miniconda installer](https://docs.conda.io/en/latest/miniconda.html), so that you get the latest version and easily add additional packages without affecting the pre-installed Python in your operating system. We recommend using default/recommended values for any settings in the installer.
+
+Once Python is installed you will need to launch a command line tool. On macOS and Linux, this is called **Terminal**. On Windows, you will use **Command Prompt**. Once you have launched the command line tool, you will need to enable the Python environment (aka the "conda environment").
+
+(INCOMPLETE INSTRUCTIONS; WORK IN PROGRESS)
+
+<!-- TODO: Image styles. Mac preferred. Describe scaling requirements. -->
+
+<!-- TODO: Header styles. What are the valid header levels? -->
+
+<!-- TODO: How to denote menu items and key accelerators? Use Control/Command for Win-Linux/macOS. -->
