@@ -2,7 +2,7 @@ Here are some guidelines if you are already working on user documentation or wan
 
 ## Documentation Scope
 
-Nion Swift is a data visualization and processing application with acquisition capabilities.
+Nion Swift is a data visualization and processing application with data acquisition capabilities.
 
 Documentation of instrument/microscope specific operations and some camera/acquisition related operations will not fit cleanly into the core user documentation and should instead be included with the instrumentation kit or more specific instrument related projects.
 
@@ -11,6 +11,19 @@ User documentation should apply to the current code in GitHub. We try to make mi
 If you are documenting a feature being developed on a branch or disabled by a feature flag, consider writing the documentation on a branch.
 
 Documentation is needed for general description, installation, use, and scripting.
+
+## General Note
+
+Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information for any of these steps. Feedback is important.
+
+## Getting Ready to Contribute
+
+1. Browse the [Nion website](https://nion.com/) to understand Nion's electron microscope product.
+1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html) (incomplete, but useful).
+1. Install Nion Swift and try to do some simple tasks (this is easier said than done; and this is where we will need some improved documentation!). You can download a drag-and-drop version of [Nion Swift for macOS](https://nion.com/swift/files/NionSwift-0.16.0.dmg), an installer of [Nion Swift for Windows](https://nion.com/swift/files/NionSwift-0.16.0.msi), or you can follow the [installation instructions]((https://nionswift.readthedocs.io/en/latest/installation.html#installation)) on macOS, Windows, or Linux.
+1. Meet the development team via email or zoom, trade contact information (email, chat, zoom, optionally phone).
+1. Review expectations and state of the product with your mentor or manager.
+<!-- Take a virtual tour of the Nion office (not yet available!). -->
 
 ## Where does the User Documentation Live?
 
