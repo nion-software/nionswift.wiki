@@ -43,6 +43,14 @@ Please [file issues](https://github.com/nion-software/nionswift/issues) for inco
 1. Review expectations and state of the product with your mentor or manager.
 <!-- Take a virtual tour of the Nion office (not yet available!). -->
 
+### Try Out the Software
+
+1. Install Nion Swift and try to do some simple tasks.
+1. You can download a drag-and-drop version of [Nion Swift 0.16.1 for macOS](https://nion.com/swift/files/NionSwift-0.16.1.dmg).
+1. You can download an installer of [Nion Swift 0.16.1 for Windows](https://nion.com/swift/files/NionSwift-0.16.1.msi).
+1. You can follow the (more complicated) [installation instructions]((https://nionswift.readthedocs.io/en/latest/installation.html#installation)) on macOS, Windows, or Linux.
+1. Note: The downloadable version of Nion Swift cannot be easily used for development since it does not include a full Python environment, but it can be used to see how the user interface works.
+
 ### Development Environment
 
 You'll need to install your favorite development environment. We use PyCharm, Visual Studio, and Spyder.
