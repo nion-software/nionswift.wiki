@@ -26,7 +26,8 @@ If your background is in scientific application programming and not in computer 
 - Experience with GitHub issues and standard [Git workflows](https://guides.github.com/activities/forking/). Have a GitHub account.
 - A familiarity with the various Python distributions including Anaconda, conda-forge, PyPI, and PyPy.
 - Ability to work in cross platform environments: Windows, macOS, Linux.
-- Experience with NumPy, SciPy, and Qt if they are used for your contribution.
+- Experience with NumPy (including indexing, broadcasting, and fancy indexing).
+- Experience with SciPy, and Qt if they are used for your contributions.
 - Willingness to work on open source. Your contributions will be licensed under the particular project's license (GPL, Apache).
 
 ## Steps for a New Developer
