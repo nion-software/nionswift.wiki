@@ -85,6 +85,7 @@ If you are submitting a pull request, you can expect the following.
 - Add tests for your code. Tests for a bug fix should fail without your code and succeed with your code. Tests for features should cover basic behavior and highlight how the code is expected to work. We generally write tests when things fail; but including some initial tests is also useful.
 - Update the user guide if your change affects user interface that is already explained in the user guide.
 - Follow the stylistic conventions you find in the existing code. Use spaces, not tabs. Use Unix line endings (LF).
+- Be sure to trim whitespace from PR's.
 
 ## Coding Style
 
