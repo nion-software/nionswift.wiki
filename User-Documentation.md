@@ -80,6 +80,32 @@ Once Python is installed you will need to launch a command line tool. On macOS a
 
 (INCOMPLETE INSTRUCTIONS; WORK IN PROGRESS)
 
+## Embedding Images
+
+- Prefer macOS in "Light Mode Appearance" to capture screenshots. If screenshots are captured on Windows or Linux, be consistent within a page and/or documentation set.
+- On macOS, capture screenshots using Cmd-Shift-4, then select the desired screen area. The screenshot will be saved to your desktop.
+- On macOS, screenshots captured on retina displays will have twice the resolution you expect. This is desired, however, you will need to specify a width when including the graphics otherwise they will appear too large in the documentation. If the "screen width" shown during capture is 450px wide, the actual image file will be 900px. You will need to explicitly set the width to 450px (see below) to make it appear correctly. Also see additional notes about preferred image widths.
+- Try to ensure all screenshots on a page have similar scaling unless fundamentally different. i.e. a screenshot of the inspector and a screenshot of the toolbar should have the same scaling (50%) whereas a screenshot of the entire desktop would not fit into a web page at 50% resolution - it will need something more like 25% or scaling.
+- Aim for 50% scaling on normal UI screenshots (i.e. image is 900px, web page width should be 450px). Aim for 37.5%, 33%, 25% scaling if appropriate. For larger screenshots (desktop or entire window), use a max width of 640px but try to keep the same scaling if there are multiple larger screenshots on a particular page.
+- Store images in `docs\graphics`. Try to reuse images where possible.
+- Use PNG file format for screenshots since it is lossless and will make the UI look correct and avoid compression artifacts.
+- Use JPG file format for photos since it will be smaller and artifacts won't be a concern.
+- Include `alt` tag to name image in web metadata (see examples below).
+
+Example of UI screenshot from `upgrading.rst`, image is 900px PNG.
+```
+.. image:: graphics/choose_project.png
+  :width: 450
+  :alt: Choose Project
+```
+
+Example of desktop screenshot from `index.rst`, image is 3010px PNG.
+```
+.. image:: graphics/workspace.png
+  :width: 640
+  :alt: The Swift Workspace
+```
+
 <!-- TODO: Image styles. Mac preferred. Describe scaling requirements. -->
 
 <!-- TODO: Header styles. What are the valid header levels? -->
