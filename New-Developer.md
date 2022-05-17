@@ -39,6 +39,7 @@ Please [file issues](https://github.com/nion-software/nionswift/issues) for inco
 ### Introductions
 
 1. Browse the [Nion website](https://nion.com/) to understand Nion's electron microscope product.
+1. Follow through the [Nion Swift QuickStart Guide](https://nionswift.readthedocs.io/en/latest/basic_use.html#basic-use).
 1. Understand the purpose of Nion Swift and read the [User's Guide](https://nionswift.readthedocs.io/en/latest/index.html) (incomplete, but useful).
 1. Meet the development team via email or zoom, trade contact information (email, chat, zoom, optionally phone).
 1. Review expectations and state of the product with your mentor or manager.
@@ -46,9 +47,8 @@ Please [file issues](https://github.com/nion-software/nionswift/issues) for inco
 
 ### Try Out the Software
 
-1. Install Nion Swift and try to do some simple tasks.
-1. You can download a drag-and-drop version of [Nion Swift 0.16.1 for macOS](https://nion.com/swift/files/NionSwift-0.16.1.dmg).
-1. You can download an installer of [Nion Swift 0.16.1 for Windows](https://nion.com/swift/files/NionSwift-0.16.1.msi).
+1. [Install a pre-packaged Nion Swift](https://nion.com/swift/downloads) and try to do some simple tasks.
+1. Follow through the [Nion Swift QuickStart Guide](https://nionswift.readthedocs.io/en/latest/basic_use.html#basic-use) if not done already.
 1. You can follow the (more complicated) [installation instructions]((https://nionswift.readthedocs.io/en/latest/installation.html#installation)) on macOS, Windows, or Linux.
 1. Note: The downloadable version of Nion Swift cannot be easily used for development since it does not include a full Python environment, but it can be used to see how the user interface works.
 
