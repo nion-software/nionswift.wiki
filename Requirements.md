@@ -162,3 +162,5 @@ to compare damage after the spectrum image.
 User wants to track items in a library file by user and data set.
 
 User wants to track items in a library file by sample and data set.
+
+User has a sequence of images and wants to compare (via cross correlation) one image to the others.
