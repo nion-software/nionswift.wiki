@@ -121,10 +121,12 @@ conda install -c nion nionswift-tool
 - configure the Python interpreter to point to your developer environment
 - create a new project using the directory `Developer\main`
 - add configuration (Python)
-- Windows script: `C:\NionApps\Miniconda3\envs\developer\Scripts\nionswift-script.py`
-- macOS script: `/path/to/miniconda3/envs/test/bin/nionswift-tool`
+- enter `nionswift` for module name and `--ui tool --no-fallback` for the parameters.
+- double check by running `python -m nionswift --ui tool --no-fallback` from the command line.
 
 ### Running with Visual Studio
+
+- Use the [Visual Studio code configuration in .vscode folder](https://github.com/nion-software/nionswift/tree/master/.vscode).
 
 ### Running with the command line
 
