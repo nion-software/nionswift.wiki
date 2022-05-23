@@ -19,6 +19,7 @@
 Note: Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information.
 
 * [Architecture](Architecture)
+* [Actions, Menus, Keys](Actions,-Menus,-Keys)
 * [Coordinate Systems](Coordinate-systems)
 * [Data Acquisition](Data-Acquisition)
 * [Data Items](Data-Items)
