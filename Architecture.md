@@ -10,6 +10,16 @@ A `DisplayItem` (aka "display") represents a particular presentation of one or m
 
 A display uses a `DisplayDataChannel` (aka display data channel) to facilitate the reduction of a data array from a data item into 1D or 2D data. The display data channel describes how to reduce data arrays of higher dimensions to either 1D or 2D data suitable for use in a display. The display data channel also describes that way the intensity of a 2D image is mapped to a color. Display data channels are components of a display item and each display data channel is associated with a single display.
 
+# Display Items, Display Layers, Graphics
+
+A display (see above) also contains a list of display layers and graphics.
+
+A `DisplayLayer` (aka "display layer") describes the drawing order and drawing characteristics of a particular display data channel within the display. Currently only line plots implement multiple layers; raster image displays only implement a single layer.
+
+TODO: Can display layers be merged with display data channels?
+
+A `Graphic` (aka "graphic") describe one of several types of graphic objects that are drawn overlaid on a display. Graphics are typically associated with a particular coordinate or coordinates of the display.
+
 # Model, Updates, Changes
 
 The model within Swift is comprised of numerous objects such as data items, display items, and computations.
