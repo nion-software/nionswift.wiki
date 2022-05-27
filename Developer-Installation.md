@@ -62,7 +62,7 @@ On Linux, if you are launching with `nionui-tool` or `nionswift-tool`, ensure th
 - Install conda (`C:\NionApps\Miniconda3`)
 ```
 C:\NionApps\Miniconda3\Scripts\Activate.bat
-conda create -n developer python=3.9 scipy pytz h5py imageio pillow tzlocal -y
+conda create -n developer python=3.9 scipy pytz h5py imageio pillow tzlocal pip -y
 conda activate developer
 ```
 ```
@@ -82,33 +82,15 @@ git clone https://github.com/nion-software/eels-analysis.git nionswift-eels-anal
 git clone https://github.com/nion-software/experimental.git nionswift-experimental
 ```
 ```
-pushd nionutils
-python setup.py develop --no-deps
-popd
-pushd niondata
-python setup.py develop --no-deps
-popd
-pushd nionui
-python setup.py develop --no-deps
-popd
-pushd nionswift
-python setup.py develop --no-deps
-popd
-pushd nionswift-io
-python setup.py develop --no-deps
-popd
-pushd nionswift-instrumentation-kit
-python setup.py develop --no-deps
-popd
-pushd nionswift-video-capture
-python setup.py develop --no-deps
-popd
-pushd nionswift-eels-analysis
-python setup.py develop --no-deps
-popd
-pushd nionswift-experimental
-python setup.py develop --no-deps
-popd
+python -m pip install --no-deps --editable nionutils
+python -m pip install --no-deps --editable niondata
+python -m pip install --no-deps --editable nionui
+python -m pip install --no-deps --editable nionswift
+python -m pip install --no-deps --editable nionswift-io
+python -m pip install --no-deps --editable nionswift-instrumentation-kit
+python -m pip install --no-deps --editable nionswift-video-capture
+python -m pip install --no-deps --editable nionswift-eels-analysis
+python -m pip install --no-deps --editable nionswift-experimental
 ```
 ```
 conda install -c nion nionswift-tool
