@@ -95,7 +95,7 @@ If you are submitting a pull request, you can expect the following.
 - Write comments to explain why, not how (let the code do that).
 - Avoid reformatting code just for the sake of reformatting; it makes review and diff difficult.
 - Review changes carefully before committing.
-- Write good commit messages ([guide1](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/), [Guide2](https://www.toolsqa.com/git/writing-good-commit-messages/)).
+- Write good commit messages ([guide1](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/), [guide2](https://www.toolsqa.com/git/writing-good-commit-messages/)).
 - Always commit with Unix-style line endings.
 - Avoid using abbreviations for variables or function names.
 - Try to write functions and methods with zero side effects.
