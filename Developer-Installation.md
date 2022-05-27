@@ -62,7 +62,7 @@ On Linux, if you are launching with `nionui-tool` or `nionswift-tool`, ensure th
 - Install conda (`C:\NionApps\Miniconda3`)
 ```
 C:\NionApps\Miniconda3\Scripts\Activate.bat
-conda create -n developer python=3.9 scipy pytz h5py imageio pillow tzlocal pip -y
+conda create -n developer -c conda-forge python=3.10 scipy pytz h5py imageio pillow tzlocal pip -y
 conda activate developer
 ```
 ```
