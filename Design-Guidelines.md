@@ -71,6 +71,7 @@ The computation editor is an example of a floating panel.
 - Before commit, it is useful to confirm test fails with old code and succeeds with new code.
 - Try to write initial tests to confirm main functionality; write additional tests only when a problem is discovered.
 - Using this test strategy minimizes the initial effort and avoids the almost-impossible "test every possible case" scenario.
+- Do not use random numbers in tests. If required for some reason, seed the random number generator for repeatability.
 
 ## Versioning File Formats and API
 
