@@ -86,6 +86,8 @@ git clone https://github.com/nion-software/eels-analysis.git nionswift-eels-anal
 git clone https://github.com/nion-software/experimental.git nionswift-experimental
 ```
 ```
+# see https://github.com/python/mypy/issues/13392
+export SETUPTOOLS_ENABLE_FEATURES="legacy-editable"
 python -m pip install --no-deps --editable nionutils
 python -m pip install --no-deps --editable niondata
 python -m pip install --no-deps --editable nionui
