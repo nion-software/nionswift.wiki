@@ -97,7 +97,7 @@ If you are submitting a pull request, you can expect the following.
 - Review changes carefully before committing.
 - Write good commit messages ([guide1](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/), [guide2](https://www.toolsqa.com/git/writing-good-commit-messages/)).
 - Always commit with Unix-style line endings.
-- Avoid using abbreviations for variables or function names.
+- Avoid using abbreviations for variables or function names. [Taming Names](https://www.simplethread.com/taming-names-in-software-development/)
 - Try to write functions and methods with zero side effects.
 - Integration tests are useful to verify behavior, but also to notice changes in behavior.
 - Write tests by exception, i.e. add test when something fails unexpectedly.
