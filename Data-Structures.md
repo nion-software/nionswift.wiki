@@ -8,10 +8,13 @@ Data structure/algorithm/agent/computation/application object:
 - Output objects, values, lists, etc.
 - Dependencies (generalization of input objects)
 - Transactions
-- Cascade deletes
+- Cascade deletes (cascade, null, deny)
 - Delete notifications
 - Change notifications
 - Persistence
+- Factory construction
+- Subclassing
+- References and components
 - Discovery (init, setup, delete after reload)
 - Scheduling, threading
 - Undo handling
