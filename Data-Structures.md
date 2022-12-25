@@ -24,8 +24,10 @@ Data structure/algorithm/agent/computation/application object:
 - Delete enabled (what should be deletable)
 - Version compatibility checking
 - Format migration 
-- Progress
-- Intermediate result cacheing
+- Progress (computations)
+- Intermediate result cacheing (computations)
+- Data streaming (computations)
+- Self describing (include schema as a reference)
 
 In addition, the object will present a UI:
 
