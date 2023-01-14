@@ -78,6 +78,7 @@ Some of the Wiki pages are out of date; they're still useful to understand the b
     * [Data Items](Data-Items)
     * [Data Storage](Data-Storage)
     * [Data Structures](Data-Structures)
+    * [Functional Overview](Functional-Overview)
     * [Line Plot Displays](Line-Plot-Display)
     * [Processing](Processing)
     * [Programming Interface](Programming-Interface)
