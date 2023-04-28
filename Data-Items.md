@@ -24,6 +24,7 @@ The new data items can support more complex organization. Key features include:
 - Datum dimension set corresponds to the final enclosed dimension set.
 - Collection/sequence dimension sets correspond to enclosing dimension sets. 
 - Hierarchical organization into arrays, lists, structures and dictionaries.
+- Sub-views of data within hierarchy.
 - Intensity scales specified by formula.
 - Dimension scales specified by formula or coordinates. Sharable.
 - Arbitrary number of intensity scales attached to datum dimension set.
