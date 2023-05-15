@@ -19,6 +19,7 @@ If your background is in scientific application programming and not in computer 
 - A degree in Computer Science or similar major.
 - Expertise in Python 3.8.
 - An understanding of abstractions, object oriented programming, functional programming.
+- Excellent UI design skills for addressing workflow, data acquisition, processing, and other user tasks.
 - Knowledge of the differences between Python [threading](https://docs.python.org/3/library/threading.html), [asyncio](https://docs.python.org/3/library/asyncio.html), and [multiprocessing](https://docs.python.org/3/library/multiprocessing.html).
 - Experience with [Python typing](https://docs.python.org/3/library/typing.html) (include generics) and use of [mypy type checker](http://mypy-lang.org/).
 - Knowledge of [closures and how they appear in Python](https://en.wikipedia.org/wiki/Closure_\(computer_programming\)).
