@@ -29,6 +29,7 @@ If your background is in scientific application programming and not in computer 
 - Experience with NumPy (including indexing, broadcasting, and fancy indexing).
 - Experience with SciPy, and Qt if they are used for your contributions.
 - Willingness to work on open source. Your contributions will be licensed under the particular project's license (GPL, Apache).
+- An aptitude for documenting complex architecture through both code and text.
 
 ## Steps for a New Developer
 
