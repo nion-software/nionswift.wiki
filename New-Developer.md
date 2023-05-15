@@ -112,13 +112,17 @@ We strongly recommend test driven development. Here is how we use it: write a te
 1. File additional issues or add explanation if not able to solve problem in existing code base.
 1. Weekly checkin to review work and plan next steps.
 
-## Recently Closed Issues and Features
+## Typical Development Workflow
 
-- [Deselecting multiple display panels fails if clicking on primary ](https://github.com/nion-software/nionswift/issues/741)
-- [Wedge mask draws incorrectly when offset is not at center](https://github.com/nion-software/nionswift/issues/688)
-- [Dragging a channel graphic outside of the data region breaks the line plot display](https://github.com/nion-software/nionswift/issues/644)
-- [Copying line plot on large image takes much longer than expected](https://github.com/nion-software/nionswift/issues/642)
-- [Dragging spot graphic moves in wrong direction for symmetric spot](https://github.com/nion-software/nionswift/issues/545)
+1. Pick a task/issue suited for your skill level and expertise based on priorities and suggestions from the team.
+1. Spend some time discussing with the team and understanding the task in detail.
+1. Why is the task required now? What are the benefits to users? What are the roadblocks? What are the prerequisite tasks?
+1. Can the task be broken into smaller steps? Can the task be split into steps that are useful for other tasks? If so, do those first.
+1. As much as possible, record plans/answers in the issue in GitHub.
+1. Make a detailed plan for implementation (use a short [tasklist](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-tasklists) in GitHub) or email to the team.
+1. Once the plan is approved by the team, begin implementing the solution.
+1. Typically, starting implementation will expose additional issues - so repeat earlier steps as required.
+1. Create a pull request for significant steps along the way. Review. Modify. Merge.
 
 ## References
 
