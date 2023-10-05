@@ -17,7 +17,7 @@ If your background is in scientific application programming and not in computer 
 ### Expert Level
 
 - A degree in Computer Science or similar major.
-- Expertise in Python 3.8.
+- Expertise in Python 3.11+.
 - Ability to demonstrate a good development workflow ([see below](#typical-development-workflow)).
 - An understanding of abstractions, object oriented programming, functional programming.
 - Excellent UI design skills for addressing workflow, data acquisition, processing, and other user tasks.
