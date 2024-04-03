@@ -76,7 +76,7 @@ If you are contributing source code, please be aware of the following decision p
 
 If you are submitting a pull request, you can expect the following.
 
-- The Nion Swift code base has very specific code formatting and documentation requirements. At a minimum, your code should be well typed and pass `mypy` and `flake8` verification tools if they are enabled for the files you are changing.
+- The Nion Swift code base has very specific code formatting and documentation requirements. At a minimum, your code should be well typed and pass `mypy` verification tool if they are enabled for the files you are changing.
 - The code base has purposely limited upstream requirements (e.g. numpy, scipy) and your code should typically not depend on any Python package not already included. This can be discussed on a case by case basis, but the bar is high for inclusion of a new dependency.
 - Any code that affects the file format in any way will receive extra strict scrutiny and be evaluated as to its fitness as a long term change. This includes any new objects that get written into the file system. Backwards and forwards compatibility are of the utmost importance.
 - Forward compatibility includes features, architecture, objects, file formats, protocols, designs, etc. All are expected to be available for several years. Your code will be evaluated with that perspective in mind.
@@ -108,6 +108,7 @@ If you are submitting a pull request, you can expect the following.
 - Use double quotes and `gettext` or `_` for UI strings.
 - Use get/set properties when there are few side effects of setting property.
 - Name methods with an action, not a noun; name properties with a noun.
+- Avoid using explicit reference counting or close methods when possible. Explore how finalize is used in existing library.
 - Write close methods to minimize errors:
   - When an object is closed, null it out so it isn’t accidentally re-used.
   - Write tests to make sure anything using an object with a close method calls close.
