@@ -1,7 +1,6 @@
 List of main areas of technology in Nion Swift project
 
 - Installer and packaging
-- UI tools
 - Build infrastructure, conda-forge
 - Documentation
 - Testing
@@ -16,7 +15,9 @@ List of main areas of technology in Nion Swift project
 - Display pipeline
 - Line plot displays
 - Raster displays
-- Thumbnails and histogram
+- Volumetric displays (future)
+- Thumbnails
+- Histogram and statistics
 - Inspectors
 - Workspaces
 - Calibrations, reference frames
@@ -27,13 +28,16 @@ List of main areas of technology in Nion Swift project
 - Undo
 - Metadata handling
 - Tables (future)
-- Actions and action recorder
-- Notification/message center (future)
-- Acquisition pipeline
+- Actions, menus, key overloads
+- Action recorder (future)
+- Notification/message center
+- Activity panel
+- Acquisition pipeline (external)
 - Acquisition view, sequence, sync'd, etc.
 - Camera and scan abstractions
 - Device implementations
 - User interface programming, declarative
+- User interface design tools (future)
 - User documentation
 - Instrument abstraction
 - Microscope/camera/scan simulator
@@ -41,3 +45,4 @@ List of main areas of technology in Nion Swift project
 - Processing integration (HyperSpy)
 - EELS analysis
 - Social presence (Twitter, mailing list, discussions)
+- Tech support
