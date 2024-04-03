@@ -1,10 +1,10 @@
 # Developer Information
 
-* [Python Primer](Python-primer)
 * [Contributing](Contributing)
-* [Debugging](Debugging)
 * [New Core Developer Step-by-step](New-Developer)
 * [Developer Installation](Developer-installation)
+* [Python Primer](Python-primer)
+* [Debugging](Debugging)
 
 # General Information
 
