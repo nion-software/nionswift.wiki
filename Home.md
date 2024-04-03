@@ -14,7 +14,7 @@
 * [Technology Areas](Technology)
 * [Release Checklist](Release-Checklist)
 
-# Code Information
+# Code Base Information
 
 Note: Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information.
 
