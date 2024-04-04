@@ -133,3 +133,8 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 - Testing
 - Tech support
 - Social presence (blog, micro-blog, mailing list, discussions)
+
+# Future Plans (incomplete)
+
+- [Data items](Future-Data-Items)
+
