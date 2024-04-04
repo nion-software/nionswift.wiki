@@ -54,7 +54,7 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 
 - Projects, profiles
 - [Data, data items](Data-Items)
-- [Calibrations, reference frames, coordinate Systems](Coordinate-systems)
+- Calibrations, reference frames, coordinate systems
 - [Computations, computation pipeline](Processing)
 - [Data storage and project file formats](Data-Storage)
 - Display items, display data channels, display layers
