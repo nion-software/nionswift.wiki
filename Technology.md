@@ -1,17 +1,20 @@
 List of main areas of technology in Nion Swift project
 
-## Infrastructure
+## Overview
 
-- Installer and packaging
-- Build infrastructure, conda-forge
-- User documentation
+- Python versions
+- Strict typing standards
 - Testing
-- Tech support
-- Social presence (blog, micro-blog, mailing list, discussions)
+- Debugging
+- Issues and prioritization
 
-## Low Level Utilities
+## Low Level Concepts
 
-- Events, data model, data streams, binding, events
+- Threading, async, performance
+- Events, data model, data streams, events
+- Binding, conversions, validators
+- Reference counting and garbage collection
+- Registry
 - Geometry
 - Date and time handling
 - Persistence
@@ -19,15 +22,23 @@ List of main areas of technology in Nion Swift project
 
 ## User Interface
 
+- Launcher (Qt-based, PyQt6, future)
+- Application, windows, dialogs
+- Floating panels (specific, general)
 - User interface programming, declarative
 - User interface design tools (future)
 - [Actions, menus, key overloads](Actions,-Menus,-Keys)
+- Canvas items, layout
+- Drawing context, drawing architecture
+- Wizard dialogs
+- Preferences dialog
 
 ## High Level Concepts
 
+- Projects, profiles
 - [Data, data items](Data-Items)
 - [Calibrations, reference frames, coordinate Systems](Coordinate-systems)
-- [Computation pipeline](Processing)
+- [Computations, computation pipeline](Processing)
 - [Data storage and project file formats](Data-Storage)
 - Display items, display data channels, display layers
 - Display pipeline
@@ -36,43 +47,72 @@ List of main areas of technology in Nion Swift project
 - Tool handling, reactor
 - Metadata handling
 - Undo
+- Data groups
+- Connections
 - Regions of interest (future)
+- Schema
 - [Data Structures](Data-Structures) (future)
+
+## Processing libraries
+
+- Data and metadata, calibrations
+- Processing functions
+- Data representation, RGB
 
 ## Specific Features
 
-- Data generator
-- Import/export
-- [API and plug-ins and documentation](Programming-Interface)
-- Script console, run script
-- Histogram and statistics
+- Data panel, browsers, filtering, sorting
 - Inspectors
-- Fourier Filtering
-- Action recorder (future)
+- Computation editor
+- Histogram and statistics
+- Import/export
 - Notification/message center
 - Activity panel
+- Data generator
+- Action recorder (future)
+
+## Scripting and API
+
+- Script console, run script, plug-in packages
+- [API and plug-ins and documentation](Programming-Interface)
+- External access (nionlib, notebooks, shared access)
+- Threading and async in scripting
 
 ## Displays
 
-- [Line plot displays](Line-Plot-Display)
+- Workspaces
 - Raster displays
+- [Line plot displays](Line-Plot-Display)
 - Volumetric displays (future)
 - Tables (future)
-- Workspaces
-- Thumbnails
 - Graphics
+- Thumbnails, cache
 
 ## Data Acquisition
 
-- Acquisition types view, sequence, sync'd, etc.
+- Acquisition overview: view, sequence, sync'd, etc.
 - [Data acquisition pipeline (external)](Data-Acquisition)
 - Camera and scan abstractions
 - Device implementations
 - Instrument abstraction
+- Instrument state handling (passive, active)
+- Acquisition UI (view panels, acquisition panel, control bars, other panels)
+- Acquisition low level (internal)
+- Drift tracking
 - Microscope/camera/scan simulator
 
 ## Additional Libraries
 
+- Alignment library (internal)
 - Graphing library integration (matplotlib)
 - Processing integration (HyperSpy)
 - EELS analysis
+
+## Infrastructure
+
+- Installer and packaging
+- Build infrastructure, conda-forge
+- User documentation
+- Testing
+- Tech support
+- Social presence (blog, micro-blog, mailing list, discussions)
