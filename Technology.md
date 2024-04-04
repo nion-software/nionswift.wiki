@@ -6,21 +6,23 @@ List of main areas of technology in Nion Swift project
 - Testing
 - Change notification, data model
 - Persistence
-- Computation pipeline
+- [Computation pipeline](Processing)
 - Data generator
-- Data and project file formats
+- [Data items](Data-Items)
+- [Data and project file formats](Data-Storage)
+- [Data Structures](Data-Structures)
 - Import/export
-- API and plug-ins and documentation
+- [API and plug-ins and documentation](Programming-Interface)
 - Script console, run script
 - Display pipeline
-- Line plot displays
+- [Line plot displays](Line-Plot-Display)
 - Raster displays
 - Volumetric displays (future)
 - Thumbnails
 - Histogram and statistics
 - Inspectors
 - Workspaces
-- Calibrations, reference frames
+- [Calibrations, reference frames, coordinate Systems](Coordinate-systems)
 - Graphics
 - Fourier Filtering
 - Performance: processing and display
@@ -28,11 +30,11 @@ List of main areas of technology in Nion Swift project
 - Undo
 - Metadata handling
 - Tables (future)
-- Actions, menus, key overloads
+- [Actions, menus, key overloads](Actions,-Menus,-Keys)
 - Action recorder (future)
 - Notification/message center
 - Activity panel
-- Acquisition pipeline (external)
+- [Data acquisition pipeline (external)](Data-Acquisition)
 - Acquisition view, sequence, sync'd, etc.
 - Camera and scan abstractions
 - Device implementations
