@@ -55,8 +55,8 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 - Projects, profiles
 - [Data, data items](Data-Items)
 - Calibrations, reference frames, coordinate systems
-- [Computations, computation pipeline](Processing)
-- [Data storage and project file formats](Data-Storage)
+- Computations, computation pipeline
+- Data storage and project file formats
 - Display items, display data channels, display layers
 - Display pipeline
 - Performance: processing and display
@@ -68,7 +68,7 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 - Connections
 - Regions of interest (future)
 - Schema
-- [Data Structures](Data-Structures) (future)
+- Data Structures
 
 ## Processing libraries
 
@@ -137,4 +137,7 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 # Future Plans (incomplete)
 
 - [Data items](Future-Data-Items)
-
+- [Computations, computation pipeline](Future-Processing)
+- [Data storage and project file formats](Future-Data-Storage)
+- [Data Structures](Future-Data-Structures)
+- [Coordinate Systems](Future-Coordinate-Systems.md)
