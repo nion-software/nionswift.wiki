@@ -85,8 +85,8 @@ git clone https://github.com/nion-software/nionswift-video-capture.git
 git clone https://github.com/nion-software/eels-analysis.git nionswift-eels-analysis
 git clone https://github.com/nion-software/experimental.git nionswift-experimental
 ```
-If you are installing the microscope simulator:
 ```
+# only if you are installing the microscope simulator.
 git clone https://github.com/nion-software/nionswift-usim.git
 ```
 ```
@@ -102,8 +102,8 @@ python -m pip install --no-deps --editable nionswift-video-capture
 python -m pip install --no-deps --editable nionswift-eels-analysis
 python -m pip install --no-deps --editable nionswift-experimental
 ```
-If you are installing the microscope simulator:
 ```
+# only if you are installing the microscope simulator.
 python -m pip install --no-deps --editable nionswift-usim
 ```
 ```
