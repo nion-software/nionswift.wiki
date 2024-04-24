@@ -85,6 +85,10 @@ git clone https://github.com/nion-software/nionswift-video-capture.git
 git clone https://github.com/nion-software/eels-analysis.git nionswift-eels-analysis
 git clone https://github.com/nion-software/experimental.git nionswift-experimental
 ```
+If you are installing the microscope simulator:
+```
+git clone https://github.com/nion-software/nionswift-usim.git
+```
 ```
 # see https://github.com/python/mypy/issues/13392
 export SETUPTOOLS_ENABLE_FEATURES="legacy-editable"
@@ -97,6 +101,10 @@ python -m pip install --no-deps --editable nionswift-instrumentation-kit
 python -m pip install --no-deps --editable nionswift-video-capture
 python -m pip install --no-deps --editable nionswift-eels-analysis
 python -m pip install --no-deps --editable nionswift-experimental
+```
+If you are installing the microscope simulator:
+```
+python -m pip install --no-deps --editable nionswift-usim
 ```
 ```
 conda install -c nion nionswift-tool
