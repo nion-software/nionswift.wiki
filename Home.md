@@ -21,6 +21,7 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 
 - Python versions
 - Strict typing standards
+- [Library Structure](LibraryStructure)
 - Testing
 - [Debugging](Debugging)
 - Issues and prioritization
