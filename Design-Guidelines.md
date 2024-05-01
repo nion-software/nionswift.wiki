@@ -2,9 +2,11 @@ This gives design guidelines for the software.
 
 ## User Interface Assumptions
 
-* Target configurations are a laptop with a touchpad and 1920x1080 screen, desktop with larger screen and two button mouse.
-* Avoid making assumptions specific to a microscope, i.e. supporting trackball is ok, but should not be required
-* Attempt to use industry standard mouse tracking and keyboard overloads, i.e. use Adobe PhotoShop, Inkscape, Figma, Word, etc. as examples
+* Target users are offline (laptop, desktop) and on microscope (powerful desktop with trackball).
+* Offline configurations are a laptop with a touchpad and 1920x1080 screen, desktop with larger screen and two button mouse.
+* Microscope configurations are a powerful desktop (dozens+ CPU cores), a large monitor, two button mouse, and trackball.
+* Avoid making assumptions specific to a microscope, i.e. _supporting_ trackball is ok, but should not be _required_.
+* Attempt to use industry standard mouse tracking concepts and keyboard overloads, i.e. use Adobe PhotoShop, Inkscape, Figma, Word, etc. as examples when possible.
 * Prefer minimal changes to avoid changing customer workflow too much and to limit scope at the same time.
 
 ## User Interface Internals
