@@ -13,6 +13,17 @@
 * [Design Guidelines](Design-guidelines)
 * [Release Checklist](Release-Checklist)
 
+# Tracks
+
+These are high level goals/tracks of development. The list is incomplete.
+
+* Improve computations: long-running, concurrent, cancellable
+* Improve experience for first time users
+* Improve display performance
+* Improve data item metadata handling
+* Improve API for 3rd party plug-ins and packages
+* Prepare for free threaded Python
+
 # Code Base Information
 
 Note: Please [file issues](https://github.com/nion-software/nionswift/issues) for incomplete, inconsistent, difficult to understand, or out of date information.
@@ -36,7 +47,7 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 - Geometry
 - Date and time handling
 - Persistence
-- Threading
+- Free threading (future)
 
 ## User Interface
 
