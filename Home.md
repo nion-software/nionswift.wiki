@@ -62,6 +62,60 @@ Note: Please [file issues](https://github.com/nion-software/nionswift/issues) fo
 - Wizard dialogs
 - Preferences dialog
 
+## Object Model
+
+```mermaid
+erDiagram
+  Project ||--|{ DataItem : contains
+  Project ||--|{ DisplayItem : contains
+  Project ||--|{ Computation : contains
+  Project ||--|{ DataGroup : contains
+  Project ||--|{ Connection : contains
+  Project ||--|{ DataStructure : contains
+  DisplayItem ||--|{ DisplayLayer : contains
+  DisplayItem ||--|{ DisplayDataChannel : contains
+  DisplayItem ||--|{ Graphic : contains
+  DisplayLayer ||--|| DisplayDataChannel : contains
+  DisplayDataChannel ||--|| DataItem : reference
+  DataItem {
+    data ndarray
+    data_descriptor DataDescriptor
+    intensity_calibration Calibration
+    dimensional_calibrations list[Calibrations]
+    metadata dict
+  }
+  DisplayItem {
+    display_type str
+    display_properties dict
+  }
+  DisplayLayer {
+    stroke_color str
+    fill_color str
+    line_width int
+    transparency float
+  }
+  DisplayDataChannel {
+    slice int
+    index tuple[int]
+    brightness float
+    contrast float
+    gamma float
+  }
+  Connection {
+    source ref
+    target ref
+  }
+  DataGroup {
+    data_items list[DataItem]
+    groups list[DataGroup]
+  }
+  Computation {
+    inputs list[DataItem]
+    outputs list[DataItem]
+    computation str
+  }
+```
+
 ## High Level Concepts
 
 - Projects, profiles
