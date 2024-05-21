@@ -120,6 +120,15 @@ conda install -c nion nionswift-tool
 - enter `nionswift` for module name and `--ui tool --no-fallback` for the parameters.
 - double check by running `python -m nionswift --ui tool --no-fallback` from the command line.
 
+### Running with PyCharm CE and Debugger
+
+You can launch `nionswift` with PyCharm CE using the alternate slower front-end based on Qt for Python.
+
+- follow the instructions above
+- install the `pyside6` package. NOTE (2024-05): use `pyside6=='6.6.*'` to avoid issues with pyside6 6.7.
+- add configuration (Python)
+- enter `nionswift` for module name and `--ui qt --no-fallback` for the parameters.
+
 ### Running with Visual Studio
 
 - Use the [Visual Studio code configuration in .vscode folder](https://github.com/nion-software/nionswift/tree/master/.vscode).
