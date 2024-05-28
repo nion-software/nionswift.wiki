@@ -141,6 +141,15 @@ You can launch `nionswift` with PyCharm CE using the alternate slower front-end 
 
 ### Running Type Checks
 
+Most `nionswift` related packages enforce strict type checking. To run type checking locally using the command line:
+
+1. ensure your conda development environment is activated
+2. ensure `mypy` is installed in your conda development environment
+3. change directory to package to be type checked (i.e. `nionswift`)
+4. run type checking with `mypy` command, which will read the file `mypy.ini` for options specific to the package you're type checking.
+
+You can also install the [PyCharm MyPy Plug-in](https://plugins.jetbrains.com/plugin/11086-mypy) for live type checking, although the plug-in is somewhat less reliable (misses some failures; highlights some things that aren't failures) than running type checking from the command line.
+
 Most type checks are run in *strict* mode.
 
 In each project, refer to the `.github/workflows/python-package.yml` for specific commands to run type checking.
