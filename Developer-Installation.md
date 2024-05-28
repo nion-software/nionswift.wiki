@@ -149,9 +149,9 @@ This [script / gist](https://gist.github.com/cmeyer/2b774bbf37f4efdb0fc4f1068335
 
 ### Running Tests
 
-In each project, refer to the `.github/workflows/python-package.yml` for specific commands to run the tests.
+Each package contributing to `nionswift` has associated integration tests.
 
-Generally, you can add a new Run/Debug Configuration with the Python Tests > Unittests type. Select your preferred Python interpreter. Select Custom. Then add additional arguments according to the specific module you are testing.
+To run the tests for a specific package, add a Run/Debug Configuration (see [PyCharm Run/debug configurations﻿](https://www.jetbrains.com/help/pycharm/run-debug-configuration.html)) with the `Python Tests` > `Unittests` type. Select your preferred Python interpreter. Select Custom. Then add additional arguments according to the specific module you are testing.
 
 Module | Target | Additional Arguments for Test
 ------ | ------ | -----------------------------
@@ -165,6 +165,8 @@ eels-analysis (lib) | Custom | discover nionswift-eels-analysis/nion -v -p '*_te
 eels-analysis (UI) | Custom | discover nionswift-eels-analysis/nionswift_plugin -v -p '*_test.py'
 
 You can also [write a script](https://gist.github.com/cmeyer/cc71f72732c29a40880047cb682ec54d) to run all tests at once. You can run scripts like this from PyCharm by creating a new Run/Debug Configuration as a Python configuration. Choose your interpreter and point the script to your test script.
+
+Each project also runs tests for each commit and PR on GitHub actions. To see how these tests are run, refer to the GitHub actino file in each project `.github/workflows/python-package.yml`. These files contain specific commands to run the tests for their respective package.
 
 ### Updating from Git
 
