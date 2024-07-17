@@ -145,6 +145,10 @@ conda install -c nion nionswift-tool
 ```
 - Copy the DLL files to Python environment (if installing for acquisition).
 
+### Updating Conda Environment
+
+`conda update --all "numpy<2"`
+
 ### Running with PyCharm CE
 
 - install PyCharm CE, run with defaults
