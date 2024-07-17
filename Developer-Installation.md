@@ -31,12 +31,42 @@ The `nion.swift` namespace in [`nionswift`](https://github.com/nion-software/nio
 
 ## How Nion Swift is Launched
 
-Nion Swift is a Python program running within an application launcher. There are a few different launchers available for different purposes.
+The "Nion Swift" program is a Python program running within a backend application launcher. There are a few different launchers available for different purposes.
 
 - [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) is the recommended launcher. It is a native C++ program that provides high performance display capabilities for everyday use.
-- `PySide2` utilizes the official Qt Python bindings to launch Nion Swift. It is native C++ for the Qt part but does not provide high performance display capabilities. However, it is useful for launch Nion Swift with a Python debugger; and for prototyping Qt-based changes to eventually go into `nionswift-tool`. The [`PyQtProxy.py`](https://github.com/nion-software/nionui/blob/master/nion/ui/PyQtProxy.py) file implements the bulk of the underlying UI in Python when launching using this technique.
-- `PyQt5` is an alternative set of Qt Python bindings to launch Nion Swift. It is similar in functionality to `PySide2` but from a 3rd party instead of the Qt Company.
-- [`nionui-tool`](https://github.com/nion-software/nionui-tool) is the underlying C++ launcher on which `nionswift-tool` is based. It is nearly identical except for the executable name, icon, and default Python application. This would be the place for development of the launcher tool itself.
+- The `PySide6` launcher utilizes the official Qt Python bindings to launch Nion Swift. It is native C++ for the Qt part but does not provide high performance display capabilities. However, it is useful for launching Nion Swift with a Python debugger and also for prototyping Qt-based changes to eventually go into `nionswift-tool`. The [`PyQtProxy.py`](https://github.com/nion-software/nionui/blob/master/nion/ui/PyQtProxy.py) file implements the bulk of the underlying UI in Python when launching using this technique.
+- [`nionui-tool`](https://github.com/nion-software/nionui-tool) is the underlying C++ launcher on which `nionswift-tool` is based. It is nearly identical except for the executable name, icon, and default Python application (i.e. branding). This would be the place for development of the launcher tool itself.
+
+To launch Nion Swift using the `nionswift-tool` from the command line, first ensure both `nionswift` and `nionswift-tool` are installed (see below) and then run either of these commands from the command line:
+
+```
+nionswift
+python -m nionswift --ui tool --no-fallback
+```
+
+To launch Nion Swift using the `nionui-tool` from the command line, first ensure both `nionswift` and `nionui-tool` are installed (see below) and then run either of these commands from the command line (note: you have to specify the application to run when running `nionui-tool`, whereas `nionswift-tool` always uses `nionui_app.nionswift` as the application):
+
+```
+nionui nionui_app.nionswift
+python -m nionui --ui tool --no-fallback nionswift
+```
+
+To launch Nion Swift using the PySide6 Qt package from the command line, first ensure both `nionswift` and `pyside6` are installed (see below) and then run either of these commands from the command line:
+
+```
+python -m nionswift --ui qt --no-fallback
+python -m nionui --ui qt --no-fallback nionswift
+```
+
+If you are making changes to `nionui-tool` itself, you can build it locally and run it directly with something like the following command:
+
+```
+/path/to/NionUILauncher.exe /path/to/python/environment nionui_app.nionswift
+```
+
+If you are making changes to `nionui-tool` that have been merged but not released, the build artifacts will be available in the Artifacts section of [the appropriate workflow run for the GitHub action here](https://github.com/nion-software/nionui-tool/actions).
+
+After finding the appropriate workflow run and the artifact matching your environment, you will download the artifact, unzip it, then install it from the command line using `conda install /path/to/conda-artifact.tar.gz` or something similar. Then you can use the instructions above to run the installed version of `nionui-tool`.
 
 ## Python Environments
 
