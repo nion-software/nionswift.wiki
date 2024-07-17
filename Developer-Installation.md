@@ -120,8 +120,12 @@ git clone https://github.com/nion-software/experimental.git nionswift-experiment
 git clone https://github.com/nion-software/nionswift-usim.git
 ```
 ```
-# see https://github.com/python/mypy/issues/13392
+# editable install type checking: see https://github.com/python/mypy/issues/13392
+# use the following line on macos before running the commands below
 export SETUPTOOLS_ENABLE_FEATURES="legacy-editable"
+# use the following line on windows
+set SETUPTOOLS_ENABLE_FEATURES=legacy-editable
+
 python -m pip install --no-deps --editable nionutils
 python -m pip install --no-deps --editable niondata
 python -m pip install --no-deps --editable nionui
