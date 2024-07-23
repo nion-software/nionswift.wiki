@@ -163,7 +163,7 @@ conda install -c nion nionswift-tool
 You can launch `nionswift` with PyCharm CE using the alternate slower front-end based on Qt for Python.
 
 - follow the instructions above
-- install the `pyside6` package. NOTE (2024-05): use `pyside6=='6.6.*'` to avoid issues with pyside6 6.7.
+- install the `pyside6` package.
 - add configuration (Python)
 - enter `nionswift` for module name and `--ui qt --no-fallback` for the parameters.
 - launch the configuration using the debugger.
