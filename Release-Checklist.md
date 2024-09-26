@@ -49,12 +49,12 @@ Some tests are difficult to automate. These are instructions for those tests.
 
 #### Launch First Time
 
-- [ ] Remove profiles and clear application settings
+- [ ] Remove profiles and clear application settings by removing files printed in output when application starts.
 - [ ] Launch. Choose project window should appear. Cancel. Application should quit.
 
 #### Launch with No Project
 
-- [ ] Set `project_reference` to `None` in `Application.start`.
+- [ ] Set `project_reference` to `None` in `Application.start`. Or remove 'last_project_reference' entry in `Profile.nsproj`.
 - [ ] Launch. Choose project window should appear. Cancel. Application should quit.
 - [ ] Launch. New. New project window should appear. Cancel. Application should quit.
 - [ ] Launch. New. Choose. Cancel. Application should not quit. Cancel. Application should quit.
