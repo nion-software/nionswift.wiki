@@ -13,7 +13,9 @@ This gives design guidelines for the software.
 
 * Application should be self-contained.
 * Configuration files should auto-generate and have a graphical editor within the application.
-* External programs should not be required, including using a browser for help files, nor command line utilities.
+* External programs should not be required, including using a browser for help files.
+* No extra processes (i.e. command line binary) should be required.
+* External access is acceptable for specific use cases, i.e. integration with iPython notebook.
 
 ## User Interface Internals
 
