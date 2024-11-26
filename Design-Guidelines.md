@@ -9,6 +9,12 @@ This gives design guidelines for the software.
 * Attempt to use industry standard mouse tracking concepts and keyboard overloads, i.e. use Adobe PhotoShop, Inkscape, Figma, Word, etc. as examples when possible.
 * Prefer minimal changes to avoid changing customer workflow too much and to limit scope at the same time.
 
+## User Interface Guidelines
+
+* Application should be self-contained.
+* Configuration files should auto-generate and have a graphical editor within the application.
+* External programs should not be required, including using a browser for help files, nor command line utilities.
+
 ## User Interface Internals
 
 * Prefer to use declarative over the older widgets. May require expanding widget library in some cases.
