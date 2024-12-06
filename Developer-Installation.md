@@ -92,7 +92,7 @@ On Linux, if you are launching with `nionui-tool` or `nionswift-tool`, ensure th
 - Install conda (`C:\NionApps\Miniconda3`)
 ```
 C:\NionApps\Miniconda3\Scripts\Activate.bat
-conda create -n developer -c conda-forge scipy pytz h5py imageio pillow tzlocal pip mypy -y
+conda create -n developer -c conda-forge scipy pytz h5py imageio pillow tzlocal tifffile pip mypy -y
 conda activate developer
 conda config --env --add channels conda-forge
 conda config --env --add channels nion
