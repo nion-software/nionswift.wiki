@@ -31,6 +31,8 @@ This gives design guidelines for the software.
 - Anything running in periodic (including async tasks) should complete quickly (< 10ms, preferably faster).
 - Move long running code to threads.
 - Do not use spin loops. Use other threading primitives instead. Loops are ok with a sleep.
+- Use async for long running tasks to guarantee things run in the main thread, i.e. UI
+- Use threads for any other long running task that doesn't need to run in the main thread
 
 ## Actions, Menu Items, Key Handling
 
