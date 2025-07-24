@@ -50,6 +50,10 @@ The new data items can support more complex organization. Key features include:
   - Fall back to old API when possible.
   - Improved indexing (xarray data.loc\[calibrated\]) (TBD).
 
+## Related Issues
+
+- [Extend data/metadata to support vector/tensor/matrix valued arrays](https://github.com/nion-software/niondata/issues/71)
+
 ## Proposed Migration
 
 - Merge data item and data and metadata objects
