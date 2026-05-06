@@ -16,6 +16,7 @@ This gives design guidelines for the software.
 * External programs should not be required, including using a browser for help files.
 * No extra processes (i.e. command line binary) should be required.
 * External access is acceptable for specific use cases, i.e. integration with iPython notebook.
+* Discoverability is preferred over hidden features.
 
 ## User Interface Internals
 
