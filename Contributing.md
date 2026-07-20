@@ -131,7 +131,8 @@ If you are submitting a pull request, you can expect the following.
 - Your code must pass existing regression tests on all supported platforms and configurations with minimal modifications to existing tests and must include reasonable test cases for its own new behavior. The continuous integration (CI) tests will automatically test this for any pull requests (PRs).
 - Your code must pass existing strict typing as determined by `mypy`. The typing should be as specific as possible (i.e. limited use of `typing.Any`).
 - If your code is rejected, we may suggest expanding the public API so that your code can be accommodated as an extension package.
-- Each commit should focus on one specific change and should not include extraneous formatting changes. Commit messages should follow the standard Git commit format (one line up to approx. 100 characters, followed by blank line, followed by explanation split into 100 character lines). If the commit _completely_ fixes an issue, it should include the "Fix #<issue-number>. " at the beginning of the first line of the commit message, e.g. "Fix #33. Fix issue with high DPI displays." Reference: [[Write Better Commits, Build Better Projects](https://github.blog/2022-06-30-write-better-commits-build-better-projects/)](https://github.blog/2022-06-30-write-better-commits-build-better-projects/)
+- Each commit should focus on one specific change and should not include extraneous formatting changes. Commit messages should follow the standard Git commit format (one line up to approx. 120 characters, followed by a blank line, followed by an explanation split into lines of 120 characters or longer). Do not reference specific issue or pull request numbers in commit messages, since those can change and are not relevant to the code change itself; describe the change instead (e.g. "Fix issue with high DPI displays"). Reference: [[Write Better Commits, Build Better Projects](https://github.blog/2022-06-30-write-better-commits-build-better-projects/)](https://github.blog/2022-06-30-write-better-commits-build-better-projects/)
+- Write commit messages in the imperative present tense ("Fix issue with…", not "Fixed…"), and do not use conventional-commit type prefixes such as `feat:` or `fix:`.
 - Add tests for your code. Tests for a bug fix should fail without your code and succeed with your code. Tests for features should cover basic behavior and highlight how the code is expected to work. We generally write tests when things fail; but including some initial tests is also useful.
 - Update the user guide if your change affects user interface that is already explained in the user guide.
 - Follow the stylistic conventions you find in the existing code. Use spaces, not tabs. Use Unix line endings (LF).
@@ -156,6 +157,12 @@ If you are submitting a pull request, you can expect the following.
 - Use double quotes and `gettext` or `_` for UI strings.
 - Use get/set properties when there are few side effects of setting property.
 - Name methods with an action, not a noun; name properties with a noun.
+- Name events `<something>_event` with a matching `handle_<something>` callback. Reserve `on_<something>` for direct callbacks where only a single client can handle the event, and comment on why a direct callback is used.
+- A single leading underscore marks a name as protected (internal to the module); a double leading underscore marks it private to the class. Do not reach past either from outside.
+- Use modern typing idioms: `X | None` rather than `typing.Optional`, the built-in `list`/`dict` for generics rather than `typing.List`/`typing.Dict`, and prefer `typing.Sequence`/`typing.Mapping` over concrete `list`/`dict` in public signatures.
+- Use fully qualified imports (import the module, not individual symbols). Keep imports sorted and grouped into standard library, third-party, and local sections; anything under `nion` is local.
+- Prefer a frozen `dataclass` over `NamedTuple` for immutable value types.
+- Give new public functions and classes docstrings that describe purpose, parameters, and return value rather than implementation details.
 - Avoid using explicit reference counting or close methods when possible. Explore how finalize is used in existing library.
 - Write close methods to minimize errors:
   - When an object is closed, null it out so it isn't accidentally re-used.
