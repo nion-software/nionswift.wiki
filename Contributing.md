@@ -12,11 +12,11 @@ For that reason, **we strongly prefer code contributions from people who use Nio
 
 ### AI-Assisted Contributions
 
-We ask that you do **not** submit AI-generated or AI-assisted pull requests unless you use Nion Swift and can fully understand, explain, and validate every change yourself.
+Using AI tools while you work is fine. What we ask is that a contribution is genuinely driven by you and not generated start to finish. You should understand the change well enough to explain and defend every line of it, answer questions about it during review, and support it afterward. The bar is your own understanding and accountability, not whether a tool was involved along the way.
 
-Using AI tools as part of your normal development workflow is fine. But you are responsible for the correctness of everything you submit, and you should be able to answer questions about the implementation as if you had written it by hand. We have received changes that look plausible but are subtly wrong, and reviewing those carefully costs more than writing the fix from scratch — so a plausible-looking patch from someone who cannot validate it is a net cost to the project, not a contribution.
+If you did use AI assistance on a change, we'd appreciate a brief note saying so in the pull request.
 
-Pull requests that the author cannot explain, or that were clearly generated without understanding the software, will be closed.
+Pull requests whose author cannot explain the change, or that were clearly produced without an understanding of the software, will be closed.
 
 ## Reporting Issues and Feature Requests
 
