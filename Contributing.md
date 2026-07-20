@@ -52,7 +52,7 @@ We recommend that you discuss a potential new feature on the [[issue tracker](ht
 
 If entered into the issue tracker, limit the issue to one specific feature, not a list of associated features.
 
-If the feature request is a larger request involving multiple individual features and capabilities, consider writing a specification document and asking for it to be recorded on this wiki site.
+If the feature request is a larger request involving multiple individual features and capabilities, consider writing a specification document and posting it on [[Nion Swift discussions](https://github.com/nion-software/nionswift/discussions)](https://github.com/nion-software/nionswift/discussions) so it can be referenced from the relevant issues.
 
 ## Triaging and Prioritization
 
@@ -77,6 +77,35 @@ We will attempt to assign value to an issue based on various criteria, including
 * Time savings for installation
 * Customer request
 * Bug bounty
+
+## Development Setup
+
+To work on Nion Swift from source, clone the repository and install it into a virtual environment as an editable install:
+
+```sh
+git clone https://github.com/nion-software/nionswift.git
+cd nionswift
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -e .
+pip install -r test-requirements.txt
+```
+
+Nion Swift is developed alongside several sibling packages (`nionutils`, `nionui`, `niondata`). `test-requirements.txt` installs the development (git `main`) versions of those packages, so install it *after* the editable install to make sure you are building and testing against current upstream. If you are also changing one of the sibling packages, install that one as an editable checkout too.
+
+Nion Swift targets Python 3.12 and later.
+
+### Running Tests and Type Checking
+
+Before opening a pull request, run the type checker and the test suite locally. Both must pass; CI will run the same checks.
+
+```sh
+mypy
+python -m pytest
+```
+
+`mypy` is configured (see `mypy.ini`) for strict checking of the `nion.swift` package, so run it with no arguments. CI runs these checks on Python 3.12, 3.13, and 3.14 across Linux, macOS, and Windows.
 
 ## Contributing Source Code
 
