@@ -1,110 +1,76 @@
-This guide assumes you are familiar with the Python path and Python environments. See [Python Primer](Python-primer) for more info.
+Use this guide to set up a Nion Swift development environment: clone the open-source repositories, create an isolated Python 3.14 environment, install packages in editable mode, and run/debug from PyCharm or VS Code.
 
-The [Contributing](Contributing) guide highlights what is expected if you submit issues or pull requests.
+## Checklist
 
-There are a few installation techniques and file layouts to use when installing Nion Swift. This one assumes you will be installing for development.
+- [ ] Install prerequisites (Git, Python environment tool, IDE)
+- [ ] Clone the Nion Swift ecosystem repositories
+- [ ] Create and activate an isolated Python 3.14 environment
+- [ ] Install packages in editable mode
+- [ ] Verify command-line launch
+- [ ] Configure PyCharm or VS Code run/debug
+- [ ] (Optional) run type checks and tests
 
 ## Nion Swift Library Structure
 
-The Nion Swift project is broken into several distinct libraries.
+The Nion Swift project includes these core libraries:
 
-- [`nionswift`](https://github.com/nion-software/nionswift/) contains the Nion Swift application. It utilizes the libraries below.
-- [`nionutils`](https://github.com/nion-software/nionutils/) contains utility functions that are used by other libraries, but not Nion Swift specific.
-- [`niondata`](https://github.com/nion-software/niondata/) contains the data algorithms and works in conjunctions with NumPy and Scipy.
-- [`nionui`](https://github.com/nion-software/nionui/) contains a general Pythonic user interface API that is used for Nion Swift, but not Nion Swift specific.
-- [`nionswift-io`](https://github.com/nion-software/nionswift-io/) contains file handlers for importing/exporting data.
-- [`nionswift-instrumentation-kit`](https://github.com/nion-software/nionswift-instrumentation-kit/) contains acquisition related user interface and algorithms.
-- [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) contains a Python launcher based on Qt/C++ with high performance display (threaded, low latency, high throughput).
-# Namespaces and Packages
+- [`nionswift`](https://github.com/nion-software/nionswift/) - the main application
+- [`nionutils`](https://github.com/nion-software/nionutils/) - shared utilities
+- [`niondata`](https://github.com/nion-software/niondata/) - data algorithms
+- [`nionui`](https://github.com/nion-software/nionui/) - Pythonic UI API
+- [`nionswift-io`](https://github.com/nion-software/nionswift-io/) - import/export handlers
+- [`nionswift-instrumentation-kit`](https://github.com/nion-software/nionswift-instrumentation-kit/) - acquisition UI and algorithms
+- [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) - recommended native launcher package
 
-The `nionswift` project is split into various packages and namespaces.
+## Namespaces and Packages
 
-The `nion.utils` namespace in the [`nionutils`](https://github.com/nion-software/nionutils/) package contains utility functions and classes used by the other packages.
+The `nionswift` ecosystem uses these namespaces:
 
-The `nion.ui` namespace in the [`nionui`](https://github.com/nion-software/nionui/) package contains a general Pythonic user interface API.
+- `nion.utils` from [`nionutils`](https://github.com/nion-software/nionutils/)
+- `nion.ui` from [`nionui`](https://github.com/nion-software/nionui/)
+- `nion.data` from [`niondata`](https://github.com/nion-software/niondata/)
+- `nion.swift.model` from [`nionswift`](https://github.com/nion-software/nionswift/) for non-UI model code
+- `nion.swift` from [`nionswift`](https://github.com/nion-software/nionswift/) for UI/application code
 
-The `nion.data` namespace in the [`niondata`](https://github.com/nion-software/niondata/) package contains data processing algorithms and works in conjunctions with NumPy and Scipy.
+## How Nion Swift Launches
 
-The `nion.swift.model` namespace in [`nionswift`](https://github.com/nion-software/nionswift/) package contains the non-UI portion of Nion Swift. Classes in this namespace do not utilize UI widgets or canvas items, although they may utilize a drawing context. They also do not reference anything in the `nion.swift` namespace.
+Nion Swift is a Python application that runs inside a launcher. Different launchers are useful for
+different development tasks.
 
-The `nion.swift` namespace in [`nionswift`](https://github.com/nion-software/nionswift/) package contains the UI portion of Nion Swift. Classes in this namespace may reference anything in any other namespace.
+- [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) is the recommended launcher
+  for normal use. It is a native launcher with high-performance display support.
+- [`nionui-tool`](https://github.com/nion-software/nionui-tool) is the underlying launcher on
+  which `nionswift-tool` is based. Use it when developing the launcher itself.
+- `PySide6` provides a pure Python/Qt launch path. It is generally slower than `nionswift-tool`,
+  but it is useful for Python debugging and for UI development work.
 
-## How Nion Swift is Launched
+In practice, there are two main development launch modes:
 
-The "Nion Swift" program is a Python program running within a backend application launcher. There are a few different launchers available for different purposes.
+- Use `nionswift-tool` for normal editing and interactive testing.
+- Use the Qt (`PySide6`) launch mode when you need Python-level debugger support.
 
-- [`nionswift-tool`](https://github.com/nion-software/nionswift-tool) is the recommended launcher. It is a native C++ program that provides high performance display capabilities for everyday use.
-- The `PySide6` launcher utilizes the official Qt Python bindings to launch Nion Swift. It is native C++ for the Qt part but does not provide high performance display capabilities. However, it is useful for launching Nion Swift with a Python debugger and also for prototyping Qt-based changes to eventually go into `nionswift-tool`. The [`PyQtProxy.py`](https://github.com/nion-software/nionui/blob/master/nion/ui/PyQtProxy.py) file implements the bulk of the underlying UI in Python when launching using this technique.
-- [`nionui-tool`](https://github.com/nion-software/nionui-tool) is the underlying C++ launcher on which `nionswift-tool` is based. It is nearly identical except for the executable name, icon, and default Python application (i.e. branding). This would be the place for development of the launcher tool itself.
+The command lines for these launch modes are listed in the launch section below.
 
-To launch Nion Swift using the `nionswift-tool` from the command line, first ensure both `nionswift` and `nionswift-tool` are installed (see below) and then run either of these commands from the command line:
+## Prerequisites
 
-```
-nionswift
-python -m nionswift --ui tool --no-fallback
-```
+Install the following before you begin:
 
-To launch Nion Swift using the `nionui-tool` from the command line, first ensure both `nionswift` and `nionui-tool` are installed (see below) and then run either of these commands from the command line (note: you have to specify the application to run when running `nionui-tool`, whereas `nionswift-tool` always uses `nionui_app.nionswift` as the application):
+- Git
+- Python 3.14-capable environment tooling: one of `venv`, `uv`, or `conda` (Miniforge recommended)
+- One IDE: PyCharm or VS Code
 
-```
-nionui nionui_app.nionswift
-python -m nionui --ui tool --no-fallback nionswift
-```
+Platform notes:
 
-To launch Nion Swift using the PySide6 Qt package from the command line, first ensure both `nionswift` and `pyside6` are installed (see below) and then run either of these commands from the command line:
+- Windows: install [Visual C++ Redistributables](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+- Linux: if using `nionswift-tool`/`nionui-tool`, ensure required Qt runtime packages are installed for your distribution
 
-```
-python -m nionswift --ui qt --no-fallback
-python -m nionui --ui qt --no-fallback nionswift
-```
+## 1) Clone the Ecosystem Repositories
 
-If you are making changes to `nionui-tool` itself, you can build it locally and run it directly with something like the following command:
+Choose a working directory and clone the repositories.
 
-```
-/path/to/NionUILauncher.exe /path/to/python/environment nionui_app.nionswift
-```
+### Core repositories
 
-If you are making changes to `nionui-tool` that have been merged but not released, the build artifacts will be available in the Artifacts section of [the appropriate workflow run for the GitHub action here](https://github.com/nion-software/nionui-tool/actions).
-
-After finding the appropriate workflow run and the artifact matching your environment, you will download the artifact, unzip it, then install it from the command line using `conda install /path/to/conda-artifact.tar.gz` or something similar. Then you can use the instructions above to run the installed version of `nionui-tool`.
-
-## Python Environments
-
-Nion Swift can be installed and launched using several Python environments and flavors.
-
-- Using [Miniconda](https://conda.io/en/master/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge) and the `conda-forge` installation channel. This is useful when you need the latest versions of common libraries.
-- Using [PyPI](https://pypi.org/). This is usually installed into a Python virtual environment. This is useful when you do not want to use a `conda` based installation.
-- Using [Anaconda](https://www.anaconda.com/products/individual)/[Miniconda](https://conda.io/en/master/miniconda.html) and the `nion` installation channel. This is useful when you want to use an Anaconda official installation.
-- Using an installer (currently only available for Windows and macOS). The installer includes a full Python environment based on the official Python distribution and the PyPI packages. This is experimental and currently difficult to extend with custom packages.
-
-Once you have decided on your environment, you should activate it and create a virtual environment in which to install Nion Swift. The instructions below assume a `conda-forge` installation using Miniconda.
-
-On Windows, ensure that the [Visual C++ Redistributables for VS 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) is installed.
-
-On Linux, if you are launching with `nionui-tool` or `nionswift-tool`, ensure that `qt5-default` is installed.
-
-`sudo apt-get install qt5-default`.
-
-### Installation Notes
-
-- Install NotePad++
-- Install Git
-- Install conda (`C:\NionApps\Miniconda3`)
-```
-C:\NionApps\Miniconda3\Scripts\Activate.bat
-conda create -n developer -c conda-forge scipy pytz h5py imageio pillow tzlocal tifffile pip mypy -y
-conda activate developer
-conda config --env --add channels conda-forge
-conda config --env --add channels nion
-conda config --env --remove channels defaults
-conda config --env --show channels
-```
-```
-cd C:\NionApps
-mkdir Developer\main
-cd Developer\main
-```
-```
+```bash
 git clone https://github.com/nion-software/nionutils.git
 git clone https://github.com/nion-software/niondata.git
 git clone https://github.com/nion-software/nionui.git
@@ -115,17 +81,87 @@ git clone https://github.com/nion-software/nionswift-video-capture.git
 git clone https://github.com/nion-software/eels-analysis.git nionswift-eels-analysis
 git clone https://github.com/nion-software/experimental.git nionswift-experimental
 ```
-```
-# only if you are installing the microscope simulator.
+
+### Optional repository
+
+```bash
 git clone https://github.com/nion-software/nionswift-usim.git
 ```
-```
-# editable install type checking: see https://github.com/python/mypy/issues/13392
-# use the following line on macos before running the commands below
-export SETUPTOOLS_ENABLE_FEATURES="legacy-editable"
-# use the following line on windows
-set SETUPTOOLS_ENABLE_FEATURES=legacy-editable
 
+## 2) Create an Isolated Python 3.14 Environment
+
+Choose one environment option.
+
+### Option A: `venv` + `python -m pip`
+
+#### macOS / Linux
+
+```bash
+python3.14 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+```
+
+#### Windows (PowerShell)
+
+```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+```
+
+### Option B: `uv`
+
+Install `uv` using your platform package manager (for example Homebrew or winget), then:
+
+#### macOS / Linux
+
+```bash
+uv venv --python 3.14 .venv
+source .venv/bin/activate
+```
+
+#### Windows (PowerShell)
+
+```powershell
+uv venv --python 3.14 .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+### Option C: `conda` (use `pip` for package installs)
+
+```bash
+conda create -n nionswift-dev python=3.14
+conda activate nionswift-dev
+python -m pip install --upgrade pip
+```
+
+## 3) Install Packages in Editable Mode
+
+Run these commands from the parent directory that contains the cloned repositories.
+
+### Install external dependencies
+
+Install the external dependencies listed in the repository `pyproject.toml` and
+`test-requirements.txt` files before installing the local packages in editable mode.
+
+#### `venv` / `conda`
+
+```bash
+python -m pip install numpy scipy tzlocal h5py imageio pillow pytz tifffile types-pytz types-tzlocal
+```
+
+#### `uv`
+
+```bash
+uv pip install numpy scipy tzlocal h5py imageio pillow pytz tifffile types-pytz types-tzlocal
+```
+
+### Install local packages in editable mode
+
+#### `venv` / `conda`
+
+```bash
 python -m pip install --no-deps --editable nionutils
 python -m pip install --no-deps --editable niondata
 python -m pip install --no-deps --editable nionui
@@ -136,127 +172,241 @@ python -m pip install --no-deps --editable nionswift-video-capture
 python -m pip install --no-deps --editable nionswift-eels-analysis
 python -m pip install --no-deps --editable nionswift-experimental
 ```
+
+#### `uv`
+
+```bash
+uv pip install --no-deps --editable nionutils
+uv pip install --no-deps --editable niondata
+uv pip install --no-deps --editable nionui
+uv pip install --no-deps --editable nionswift
+uv pip install --no-deps --editable nionswift-io
+uv pip install --no-deps --editable nionswift-instrumentation-kit
+uv pip install --no-deps --editable nionswift-video-capture
+uv pip install --no-deps --editable nionswift-eels-analysis
+uv pip install --no-deps --editable nionswift-experimental
 ```
-# only if you are installing the microscope simulator.
+
+### Optional: microscope simulator
+
+#### `venv` / `conda`
+
+```bash
 python -m pip install --no-deps --editable nionswift-usim
 ```
-```
-conda install -c nion nionswift-tool
-```
-- Copy the DLL files to Python environment (if installing for acquisition).
 
-### Updating Conda Environment
+#### `uv`
 
-`conda update --all`
-
-### Running with PyCharm CE
-
-- install PyCharm CE, run with defaults
-- configure the Python interpreter to point to your developer environment
-- create a new project using the directory `Developer\main`
-- add configuration (Python)
-- enter `nionswift` for module name and `--ui tool --no-fallback` for the parameters.
-- double check by running `python -m nionswift --ui tool --no-fallback` from the command line.
-
-### Running with PyCharm CE and Debugger
-
-You can launch `nionswift` with PyCharm CE using the alternate slower front-end based on Qt for Python.
-
-- follow the instructions above
-- install the `pyside6` package.
-- add configuration (Python)
-- enter `nionswift` for module name and `--ui qt --no-fallback` for the parameters.
-- launch the configuration using the debugger.
-
-### Running with Visual Studio
-
-- Use the [Visual Studio code configuration in .vscode folder](https://github.com/nion-software/nionswift/tree/master/.vscode).
-
-### Running with the command line
-
-- Activate your Python environment with Swift installed
-- `nionswift` from command line
-
-### Running Type Checks
-
-Most `nionswift` related packages enforce strict type checking. To run type checking locally using the command line:
-
-1. ensure your conda development environment is activated
-2. ensure `mypy` is installed in your conda development environment
-3. change directory to package to be type checked (i.e. `nionswift`)
-4. run type checking with `mypy` command, which will read the file `mypy.ini` for options specific to the package you're type checking.
-
-You can also install the [PyCharm MyPy Plug-in](https://plugins.jetbrains.com/plugin/11086-mypy) for live type checking, although the plug-in is somewhat less reliable (misses some failures; highlights some things that aren't failures) than running type checking from the command line.
-
-Most type checks are run in *strict* mode.
-
-In each project, refer to the `.github/workflows/python-package.yml` for specific commands to run type checking.
-
-This [script / gist](https://gist.github.com/cmeyer/2b774bbf37f4efdb0fc4f10683353fb7) may serve as a useful template for running mass type checks from the command line.
-
-### Running Tests
-
-Each package contributing to `nionswift` has associated integration tests.
-
-To run the tests for a specific package, add a Run/Debug Configuration (see [PyCharm Run/debug configurations﻿](https://www.jetbrains.com/help/pycharm/run-debug-configuration.html)) with the `Python Tests` > `Unittests` type. Select your preferred Python interpreter. Select Custom. Then add additional arguments according to the specific module you are testing.
-
-Module | Target | Additional Arguments for Test
------- | ------ | -----------------------------
-nionswift | Custom | discover -s nionswift/nion/swift/test -p "*_test.py"
-nionutils | Custom | discover -s nionutils/nion/utils/test -p "*_test.py"
-niondata | Custom | discover -s niondata/nion/data/test -p "*_test.py"
-nionui | Custom | discover -s nionui/nion/ui/test -p "*_test.py"
-nionswift-io (DM) | Module name | dm3parser_test.TestDM3ImportExportClass
-nionswift-instrumentation-kit | Custom | discover -s nion/instrumentation/test -p "*_test.py" 
-eels-analysis (lib) | Custom | discover nionswift-eels-analysis/nion -v -p '*_test.py'
-eels-analysis (UI) | Custom | discover nionswift-eels-analysis/nionswift_plugin -v -p '*_test.py'
-
-You can also [write a script](https://gist.github.com/cmeyer/cc71f72732c29a40880047cb682ec54d) to run all tests at once. You can run scripts like this from PyCharm by creating a new Run/Debug Configuration as a Python configuration. Choose your interpreter and point the script to your test script.
-
-Each project also runs tests for each commit and PR on GitHub actions. To see how these tests are run, refer to the GitHub actino file in each project `.github/workflows/python-package.yml`. These files contain specific commands to run the tests for their respective package.
-
-### Updating from Git
-
-```
-pushd nionutils
-git pull origin master
-popd
-pushd niondata
-git pull origin master
-popd
-pushd nionui
-git pull origin master
-popd
-pushd nionswift
-git pull origin master
-popd
-pushd nionswift-io
-git pull origin master
-popd
-pushd nionswift-instrumentation-kit
-git pull origin master
-popd
-pushd nionswift-video-capture
-git pull origin master
-popd
-pushd nionswift-eels-analysis
-git pull origin master
-popd
-pushd nionswift-experimental
-git pull origin master
-popd
+```bash
+uv pip install --no-deps --editable nionswift-usim
 ```
 
-### Installing the Microscope Simulator
+### Install launcher package from PyPI
 
+Use `nionswift-tool` as the recommended runtime launcher package.
+
+#### `venv` / `conda`
+
+```bash
+python -m pip install nionswift-tool
 ```
-git clone https://github.com/nion-software/nionswift-usim.git
 
-pushd nionswift-usim
-python setup.py develop --no-deps
-popd
+#### `uv`
 
-pushd nionswift-usim
-git pull origin master
-popd
+```bash
+uv pip install nionswift-tool
+```
+
+## 4) Launch Nion Swift
+
+### Recommended launcher (`nionswift-tool`)
+
+```bash
+nionswift
+python -m nionswift --ui tool --no-fallback
+```
+
+### Alternate launcher (`nionui-tool`)
+
+```bash
+nionui nionui_app.nionswift
+python -m nionui --ui tool --no-fallback nionswift
+```
+
+### Python Qt fallback (useful for debugging)
+
+```bash
+python -m nionswift --ui qt --no-fallback
+python -m nionui --ui qt --no-fallback nionswift
+```
+
+## 5) Configure IDE Run/Debug
+
+### PyCharm
+
+1. Open the parent folder containing all cloned repositories.
+2. Set the interpreter to your active environment (`.venv` or `nionswift-dev`).
+3. Add a Python run configuration:
+   - Module name: `nionswift`
+   - Parameters: `--ui tool --no-fallback`
+4. Run once from the terminal to confirm environment activation and launch behavior.
+
+### PyCharm Debug Mode
+
+For Python-level debugging of UI flow, run in Qt mode:
+
+- Module name: `nionswift`
+- Parameters: `--ui qt --no-fallback`
+
+Install PySide6 first if needed:
+
+```bash
+python -m pip install pyside6
+```
+
+If you use `uv`:
+
+```bash
+uv pip install pyside6
+```
+
+### VS Code
+
+1. Open the parent folder containing all cloned repositories.
+2. Select your environment interpreter from Command Palette (`Python: Select Interpreter`).
+3. Reuse or adapt the launch configs in the `nionswift/.vscode` folder.
+4. Use module launch equivalent to:
+
+```bash
+python -m nionswift --ui tool --no-fallback
+```
+
+## 6) Update Workflow
+
+Update all repositories, then reinstall editable packages only when needed.
+
+### Update all repos (macOS / Linux)
+
+```bash
+for repo in nionutils niondata nionui nionswift nionswift-io nionswift-instrumentation-kit nionswift-video-capture nionswift-eels-analysis nionswift-experimental; do
+  (cd "$repo" && git pull --ff-only origin master)
+done
+```
+
+### Update all repos (Windows PowerShell)
+
+```powershell
+$repos = @(
+  "nionutils",
+  "niondata",
+  "nionui",
+  "nionswift",
+  "nionswift-io",
+  "nionswift-instrumentation-kit",
+  "nionswift-video-capture",
+  "nionswift-eels-analysis",
+  "nionswift-experimental"
+)
+
+foreach ($repo in $repos) {
+  Push-Location $repo
+  git pull --ff-only origin master
+  Pop-Location
+}
+```
+
+### Refresh environment packages
+
+#### `venv` / `conda`
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install --upgrade nionswift-tool
+```
+
+#### `uv`
+
+```bash
+uv pip install --upgrade nionswift-tool
+```
+
+## 7) Type Checking
+
+Run strict `mypy` checks from each target repository root.
+
+### Install `mypy`
+
+#### `venv` / `conda`
+
+```bash
+python -m pip install mypy
+```
+
+#### `uv`
+
+```bash
+uv pip install mypy
+```
+
+### Run
+
+```bash
+mypy
+```
+
+For package-specific CI commands, inspect each repository's `.github/workflows/python-package.yml`.
+
+## 8) Tests
+
+Test each package from its own repository directory with `pytest`.
+
+Install `pytest` in your active environment if needed:
+
+```bash
+python -m pip install pytest
+```
+
+If you use `uv`:
+
+```bash
+uv pip install pytest
+```
+
+Run tests for one package:
+
+```bash
+cd nionswift
+pytest
+```
+
+Run tests for multiple packages (macOS / Linux):
+
+```bash
+for repo in nionutils niondata nionui nionswift nionswift-io nionswift-instrumentation-kit nionswift-video-capture nionswift-eels-analysis nionswift-experimental; do
+  (cd "$repo" && pytest)
+done
+```
+
+In PyCharm or VS Code, configure test runs as `pytest` and set the package directory as the working directory.
+
+## 9) Uninstall / Cleanup
+
+### `venv` / `uv`
+
+#### macOS / Linux
+
+```bash
+rm -rf .venv
+```
+
+#### Windows (PowerShell)
+
+```powershell
+Remove-Item -Recurse -Force .venv
+```
+
+### `conda`
+
+```bash
+conda remove -n nionswift-dev --all
 ```
