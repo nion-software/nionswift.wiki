@@ -162,15 +162,15 @@ uv pip install numpy scipy tzlocal h5py imageio pillow pytz tifffile types-pytz 
 #### `venv` / `conda`
 
 ```bash
-python -m pip install --no-deps --editable nionutils
-python -m pip install --no-deps --editable niondata
-python -m pip install --no-deps --editable nionui
-python -m pip install --no-deps --editable nionswift
-python -m pip install --no-deps --editable nionswift-io
-python -m pip install --no-deps --editable nionswift-instrumentation-kit
-python -m pip install --no-deps --editable nionswift-video-capture
-python -m pip install --no-deps --editable nionswift-eels-analysis
-python -m pip install --no-deps --editable nionswift-experimental
+python -m pip install --no-deps --editable nionutils --config-settings editable_mode=compat
+python -m pip install --no-deps --editable niondata --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionui --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionswift --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionswift-io --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionswift-instrumentation-kit --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionswift-video-capture --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionswift-eels-analysis --config-settings editable_mode=compat
+python -m pip install --no-deps --editable nionswift-experimental --config-settings editable_mode=compat
 ```
 
 #### `uv`
@@ -192,7 +192,7 @@ uv pip install --no-deps --editable nionswift-experimental
 #### `venv` / `conda`
 
 ```bash
-python -m pip install --no-deps --editable nionswift-usim
+python -m pip install --no-deps --editable nionswift-usim --config-settings editable_mode=compat
 ```
 
 #### `uv`
